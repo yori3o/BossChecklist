@@ -1,0 +1,25 @@
+{
+  "refmap": "boss_checklist.refmap.json",
+  "required": true,
+  "package": "com.yori3o.boss_checklist.common.mixin",
+  "compatibilityLevel": "${java}",
+  "client": [
+    "PauseScreenMixin",
+    "MouseMixin",
+    "ClientLanguageMixin",
+    "ClientLanguageAccessor",
+    "InventoryScreenMixin",
+    "CreativeModeInventoryScreenMixin",
+    "DeleteWorldMixin"
+  ],
+  "mixins": [
+    "ServerLevelMixin",
+    "FrostMonarchMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

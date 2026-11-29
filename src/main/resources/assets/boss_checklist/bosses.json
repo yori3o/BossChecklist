@@ -1,0 +1,3951 @@
+[
+  {
+    "drops": [
+      "hs_bosses:sand_sword_test"
+    ],
+    "id": "hs_bosses:sand_warrior",
+    "scale": 19,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 1
+  },
+  {
+    "drops": [
+      "conjurer_illager:conjurer_hat",
+      "conjurer_illager:music_disc_delve_deeper#10%",
+      "conjurer_illager:throwable_ball",
+      "conjurer_illager:throwing_card",
+      "minecraft:emerald"
+    ],
+    "id": "conjurer_illager:conjurer",
+    "scale": 22,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 2,
+    "type": 2,
+    "mod_versions": {
+      "26.1-neoforge": "1.2.0"
+    }
+  },
+  {
+    "drops": [
+      "bettertridents:trident_fragment",
+      "endrem:guardian_eye#35%",
+      "loot_n_explore:elder_guardian_eye",
+      "minecraft:cod#30%",
+      "minecraft:prismarine_crystals#20%",
+      "minecraft:prismarine_shard#66%",
+      "minecraft:tide_armor_trim_smithing_template#20%",
+      "minecraft:wet_sponge"
+    ],
+    "id": "minecraft:elder_guardian",
+    "scale": 12,
+    "y_offset": -5,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 3,
+    "type": 2
+  },
+  {
+    "drops": [
+      "minecraft:copper_ingot",
+      "wetlands:copper_gear#50%",
+      "wetlands:elder_gear_golem_heart"
+    ],
+    "id": "wetlands:elder_gear_golem",
+    "scale": 17,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 4,
+    "mod_version": "1.2"
+  },
+  {
+    "drops": [
+      "frostiful:frozen_rod"
+    ],
+    "id": "frostiful:frostologer",
+    "scale": 26,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 5,
+    "type": 2,
+    "legacy_scale": 30,
+    "legacy_y_offset": 26,
+    "mod_versions": {
+      "1.21.1-fabric": "2.3.2+1.21.1",
+      "1.21.1-neoforge": "2.3.3+1.21.1-neoforge",
+      "26.1-fabric": "3.1.1+26.1.x",
+      "26.1-neoforge": "3.1.1+26.1.x"
+    }
+  },
+  {
+    "drops": [
+      "mowziesmobs:wrought_axe",
+      "mowziesmobs:wrought_helmet"
+    ],
+    "id": "mowziesmobs:ferrous_wroughtnaut",
+    "scale": 15,
+    "y_offset": 13,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 6,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.8.2"
+    }
+  },
+  {
+    "drops": [
+      "bosses_of_mass_destruction:crystal_fruit",
+      "bosses_of_mass_destruction:void_thorn"
+    ],
+    "id": "bosses_of_mass_destruction:void_blossom",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 7,
+    "mod_versions": {
+      "1.21.1-fabric": "1.10.2-1.21.1",
+      "1.21.1-neoforge": "1.3.3"
+    }
+  },
+  {
+    "drops": [
+      "twilightforest:naga_scale",
+      "twilightforest:naga_trophy"
+    ],
+    "id": "twilightforest:naga",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 8,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "aether:bronze_dungeon_key",
+      "aether:carved_stone"
+    ],
+    "id": "aether:slider",
+    "scale": 20,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 9,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.11",
+      "1.21.1-neoforge": "1.5.10"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:iron_colossus_relic",
+      "armageddon_mod:iron_colossus_treasure_bag"
+    ],
+    "id": "armageddon_mod:the_iron_colossus",
+    "scale": 16,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 10,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "mutantmonsters:mutant_skeleton_limb",
+      "mutantmonsters:mutant_skeleton_pelvis",
+      "mutantmonsters:mutant_skeleton_rib",
+      "mutantmonsters:mutant_skeleton_shoulder_pad",
+      "mutantmonsters:mutant_skeleton_skull"
+    ],
+    "id": "mutantmonsters:mutant_skeleton",
+    "scale": 19,
+    "y_offset": 30,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 11,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "21.1.1",
+      "1.21.1-neoforge": "21.1.1",
+      "26.1-fabric": "26.1.3",
+      "26.1-neoforge": "26.1.3",
+      "26.2-fabric": "26.2.2",
+      "26.2-neoforge": "26.2.2",
+      "26.3-fabric": "26.3.1",
+      "26.3-neoforge": "26.3.1"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:gunpowder"
+    ],
+    "id": "mutantmonsters:mutant_creeper",
+    "scale": 19,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 12,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "21.1.1",
+      "1.21.1-neoforge": "21.1.1",
+      "26.1-fabric": "26.1.3",
+      "26.1-neoforge": "26.1.3",
+      "26.2-fabric": "26.2.2",
+      "26.2-neoforge": "26.2.2",
+      "26.3-fabric": "26.3.1",
+      "26.3-neoforge": "26.3.1"
+    }
+  },
+  {
+    "drops": [
+      "mutantmonsters:hulk_hammer"
+    ],
+    "id": "mutantmonsters:mutant_zombie",
+    "scale": 20,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 13,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "21.1.1",
+      "1.21.1-neoforge": "21.1.1",
+      "26.1-fabric": "26.1.3",
+      "26.1-neoforge": "26.1.3",
+      "26.2-fabric": "26.2.2",
+      "26.2-neoforge": "26.2.2",
+      "26.3-fabric": "26.3.1",
+      "26.3-neoforge": "26.3.1"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:bone",
+      "minecraft:ender_pearl",
+      "twilightforest:exanimate_essence",
+      "twilightforest:fortification_scepter#25%",
+      "twilightforest:lich_trophy",
+      "twilightforest:lifedrain_scepter#25%",
+      "twilightforest:twilight_scepter#25%",
+      "twilightforest:zombie_scepter#25%",
+      "minecraft:golden_sword",
+      "minecraft:golden_helmet",
+      "minecraft:golden_chestplate",
+      "minecraft:golden_leggings",
+      "minecraft:golden_boots"
+    ],
+    "id": "twilightforest:lich",
+    "scale": 21,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 14,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "twilightforest:diamond_minotaur_axe",
+      "twilightforest:meef_stroganoff",
+      "twilightforest:minoshroom_trophy"
+    ],
+    "id": "twilightforest:minoshroom",
+    "scale": 22,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 15,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "goety:spider_egg",
+      "goety:spider_nest#11%",
+      "goety:treasure_pouch",
+      "goety:venomous_fang",
+      "minecraft:cobweb#80%",
+      "minecraft:spider_eye"
+    ],
+    "id": "goety:brood_mother",
+    "scale": 12,
+    "y_offset": -9,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 16,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:goblin_lord_relic",
+      "armageddon_mod:goblin_lord_treasure_bagg"
+    ],
+    "id": "armageddon_mod:the_gobelin_lord",
+    "scale": 14,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 17,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:arion_relic",
+      "armageddon_mod:arion_treasurebag"
+    ],
+    "id": "armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 18,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "block_factorys_bosses:sandworm_gauntlet"
+    ],
+    "id": "block_factorys_bosses:sandworm",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 19,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.1.2"
+    }
+  },
+  {
+    "drops": [
+      "block_factorys_bosses:ice_gauntlet"
+    ],
+    "id": "block_factorys_bosses:yeti",
+    "scale": 11,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 20,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.1.2"
+    }
+  },
+  {
+    "id": "block_factorys_bosses:kraken",
+    "drops": [
+      "block_factorys_bosses:kraken_tooth"
+    ],
+    "scale": 3,
+    "y_offset": 0,
+    "broken_model": false,
+    "position": 21,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.1.2"
+    }
+  },
+  {
+    "drops": [
+      "illagerinvasion:primal_essence",
+      "minecraft:emerald"
+    ],
+    "id": "illagerinvasion:invoker",
+    "scale": 26,
+    "y_offset": 19,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 22,
+    "legacy_scale": 30,
+    "legacy_y_offset": 30,
+    "mod_versions": {
+      "1.21.1-fabric": "21.1.6",
+      "1.21.1-neoforge": "21.1.6",
+      "26.1-fabric": "26.1.0",
+      "26.1-neoforge": "26.1.0",
+      "26.2-fabric": "26.2.0",
+      "26.2-neoforge": "26.2.0"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:eldorath_relic",
+      "armageddon_mod:eldorath_treasure_bag"
+    ],
+    "id": "armageddon_mod:eldoraththe_ancient_builder",
+    "scale": 16,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 23,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "blue_skies:loot_bag_summoner",
+      "blue_skies:summoner_trophy"
+    ],
+    "id": "blue_skies:summoner",
+    "scale": 24,
+    "y_offset": 11,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 24
+  },
+  {
+    "drops": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "minecraft:bone",
+      "minecraft:diamond",
+      "minecraft:enchanted_book"
+    ],
+    "id": "bosses_of_mass_destruction:lich",
+    "scale": 16,
+    "y_offset": 6,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 25,
+    "mod_versions": {
+      "1.21.1-fabric": "1.10.2-1.21.1",
+      "1.21.1-neoforge": "1.3.3"
+    }
+  },
+  {
+    "drops": [
+      "galosphere:preserved_flesh",
+      "galosphere:preserved_template"
+    ],
+    "id": "galosphere:berserker",
+    "scale": 21,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "1.21.1-1.5.4",
+      "1.21.1-neoforge": "1.5.5"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:tree_ent_trophy#50%",
+      "luminous_beasts:music_disc_os_piano#50%",
+      "luminous_beasts:tree_ent_root#40%"
+    ],
+    "id": "luminous_beasts:tree_ent",
+    "scale": 20,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.01,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:cherry_tree_ent_trophy",
+      "luminous_beasts:music_disc_os_piano",
+      "luminous_beasts:tree_ent_root"
+    ],
+    "id": "luminous_beasts:cherry_tree_ent",
+    "scale": 20,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.02,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:music_disc_amethyst#50%",
+      "luminous_beasts:hermit_king_trophy#50%",
+      "luminous_beasts:shellmet_helmet#40%"
+    ],
+    "id": "luminous_beasts:hermit_king",
+    "scale": 25,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.03,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:golden_hermit_king_trophy",
+      "luminous_beasts:music_disc_amethyst",
+      "luminous_beasts:shellmet_helmet"
+    ],
+    "id": "luminous_beasts:golden_hermit_king",
+    "scale": 25,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.04,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:music_disc_medieval_sands#50%",
+      "luminous_beasts:mummy_trophy#50%",
+      "luminous_beasts:mummy_wraps_helmet#40%"
+    ],
+    "id": "luminous_beasts:mummy",
+    "scale": 26,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.05,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:red_mummy_trophy",
+      "luminous_beasts:music_disc_medieval_sands",
+      "luminous_beasts:mummy_wraps_helmet"
+    ],
+    "id": "luminous_beasts:red_mummy",
+    "scale": 26,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.06,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:yeti_trophy#50%",
+      "luminous_beasts:music_disc_blizzard#50%",
+      "luminous_beasts:yeti_horn#40%"
+    ],
+    "id": "luminous_beasts:yeti",
+    "scale": 24,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.07,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:arid_yeti_trophy",
+      "luminous_beasts:music_disc_blizzard",
+      "luminous_beasts:yeti_horn"
+    ],
+    "id": "luminous_beasts:arid_yeti",
+    "scale": 23,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.08,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:sea_viper_trophy#50%",
+      "luminous_beasts:music_disc_submerged#50%",
+      "luminous_beasts:sea_viper_fang#40%"
+    ],
+    "id": "luminous_beasts:sea_viper",
+    "scale": 16,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.09,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:coral_sea_viper_trophy",
+      "luminous_beasts:music_disc_submerged",
+      "luminous_beasts:sea_viper_fang"
+    ],
+    "id": "luminous_beasts:coral_sea_viper",
+    "scale": 16,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.1,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:music_disc_aerie#50%",
+      "luminous_beasts:vile_gator_trophy#50%",
+      "luminous_beasts:gator_tooth#40%"
+    ],
+    "id": "luminous_beasts:vile_gator",
+    "scale": 17,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.11,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:frigid_gator_trophy",
+      "luminous_beasts:music_disc_aerie",
+      "luminous_beasts:gator_tooth"
+    ],
+    "id": "luminous_beasts:frigid_gator",
+    "scale": 17,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.12,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:phoenix_trophy#50%",
+      "luminous_beasts:music_disc_sunrise#50%",
+      "luminous_beasts:phoenix_feather#40%"
+    ],
+    "id": "luminous_beasts:phoenix",
+    "scale": 13,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.13,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:wind_phoenix_trophy",
+      "luminous_beasts:music_disc_sunrise",
+      "luminous_beasts:phoenix_feather"
+    ],
+    "id": "luminous_beasts:wind_phoenix",
+    "scale": 13,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.14,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:music_disc_fizz#50%",
+      "luminous_beasts:bone_stalker_trophy#50%",
+      "luminous_beasts:bone_rattle#40%"
+    ],
+    "id": "luminous_beasts:bone_stalker",
+    "scale": 25,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.15,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:bogged_bone_stalker_trophy",
+      "luminous_beasts:music_disc_fizz",
+      "luminous_beasts:bone_rattle"
+    ],
+    "id": "luminous_beasts:bogged_bone_stalker",
+    "scale": 25,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.16,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:witch_doctor_trophy#50%",
+      "luminous_beasts:music_disc_firebugs#50%",
+      "luminous_beasts:jungle_pendant#40%"
+    ],
+    "id": "luminous_beasts:witch_doctor",
+    "scale": 24,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.17,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:woodland_witch_doctor_trophy",
+      "luminous_beasts:music_disc_firebugs",
+      "luminous_beasts:jungle_pendant"
+    ],
+    "id": "luminous_beasts:woodland_witch_doctor",
+    "scale": 24,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.18,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:luminous_moth_trophy#50%",
+      "luminous_beasts:music_disc_left_to_bloom#50%",
+      "luminous_beasts:luminous_antennae#40%"
+    ],
+    "id": "luminous_beasts:luminous_moth",
+    "scale": 16,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.19,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:albino_moth_trophy",
+      "luminous_beasts:music_disc_left_to_bloom",
+      "luminous_beasts:luminous_antennae"
+    ],
+    "id": "luminous_beasts:albino_moth",
+    "scale": 16,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.2,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:horseless_headsman_trophy#50%",
+      "luminous_beasts:music_disc_creaking_woods#50%",
+      "luminous_beasts:pumpkin_helmet_helmet#40%"
+    ],
+    "id": "luminous_beasts:horseless_headsman",
+    "scale": 22,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.21,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:scarecrow_trophy",
+      "luminous_beasts:music_disc_creaking_woods",
+      "luminous_beasts:pumpkin_helmet_helmet"
+    ],
+    "id": "luminous_beasts:the_scarecrow",
+    "scale": 22,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.22,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:crimson_mushlin_king_trophy#50%",
+      "luminous_beasts:music_disc_sunset_at_glengorm#50%",
+      "luminous_beasts:spore_bundle#40%"
+    ],
+    "id": "luminous_beasts:crimson_mushlin_king",
+    "scale": 21,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.23,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:warped_mushlin_king_trophy",
+      "luminous_beasts:music_disc_sunset_at_glengorm",
+      "luminous_beasts:spore_bundle"
+    ],
+    "id": "luminous_beasts:warped_mushlin_king",
+    "scale": 21,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.24,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:executioner_trophy#50%",
+      "luminous_beasts:music_disc_ritual#50%",
+      "luminous_beasts:executioner_cowl_helmet#40%"
+    ],
+    "id": "luminous_beasts:piglin_executioner",
+    "scale": 23,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.25,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:basalt_executioner_trophy",
+      "luminous_beasts:music_disc_ritual",
+      "luminous_beasts:executioner_cowl_helmet"
+    ],
+    "id": "luminous_beasts:basalt_executioner",
+    "scale": 23,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.26,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:furnace_trophy#50%",
+      "luminous_beasts:music_disc_a_day_in_the_nether#50%",
+      "luminous_beasts:molten_coal#40%"
+    ],
+    "id": "luminous_beasts:the_furnace",
+    "scale": 13,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.27,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "luminous_beasts:soul_furnace_trophy",
+      "luminous_beasts:music_disc_a_day_in_the_nether",
+      "luminous_beasts:molten_coal"
+    ],
+    "id": "luminous_beasts:soul_furnace",
+    "scale": 13,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 26.28,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.8"
+    }
+  },
+  {
+    "drops": [
+      "blue_skies:loot_bag_starlit_crusher",
+      "blue_skies:starlit_crusher_trophy"
+    ],
+    "id": "blue_skies:starlit_crusher",
+    "scale": 14,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 27
+  },
+  {
+    "drops": [
+      "eeeabsmobs:heart_of_pagan",
+      "eeeabsmobs:soul_summon_necklace"
+    ],
+    "id": "eeeabsmobs:corpse_warlock",
+    "scale": 19,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 28,
+    "mod_versions": {
+      "1.21.1-fabric": "1.0.2",
+      "1.21.1-neoforge": "1.0.2"
+    }
+  },
+  {
+    "drops": [
+      "friendsandfoes:wildfire_crown_fragment"
+    ],
+    "id": "friendsandfoes:wildfire",
+    "scale": 18,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 29,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "5.0.4",
+      "1.21.1-neoforge": "5.0.4",
+      "26.1-fabric": "5.0.4",
+      "26.1-neoforge": "5.0.4",
+      "26.2-fabric": "5.0.4",
+      "26.2-neoforge": "5.0.4",
+      "26.3-fabric": "5.0.4",
+      "26.3-neoforge": "5.0.4"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:feather#50%",
+      "mowziesmobs:sol_visage"
+    ],
+    "id": "mowziesmobs:umvuthi",
+    "scale": 15,
+    "y_offset": 13,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 30,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.8.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:treasure_pouch",
+      "minecraft:enchanted_book",
+      "minecraft:glass_bottle#10%",
+      "minecraft:glowstone_dust#10%",
+      "minecraft:gunpowder#10%",
+      "minecraft:redstone#10%",
+      "minecraft:spider_eye#10%",
+      "minecraft:stick#20%",
+      "minecraft:sugar#10%"
+    ],
+    "id": "goety:crone",
+    "scale": 21,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 31,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "mowziesmobs:ice_crystal",
+      "mowziesmobs:music_disc_petiole"
+    ],
+    "id": "mowziesmobs:frostmaw",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 32,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.8.2"
+    }
+  },
+  {
+    "drops": [
+      "mowziesmobs:earthrend_gauntlet",
+      "mowziesmobs:geomancer_beads#20%",
+      "mowziesmobs:geomancer_belt#20%",
+      "mowziesmobs:geomancer_robe#20%",
+      "mowziesmobs:geomancer_sandals#20%",
+      "mowziesmobs:sculptor_staff#20%"
+    ],
+    "id": "mowziesmobs:sculptor",
+    "scale": 18,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 33,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.8.2"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:draugr"
+    ],
+    "id": "soulsweapons:draugr_boss",
+    "scale": 17,
+    "y_offset": 17,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 34,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:essence_of_eventide",
+      "soulsweapons:lord_soul_dark"
+    ],
+    "id": "soulsweapons:night_shade",
+    "scale": 17,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 35,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "illageandspillage:totem_of_banishment"
+    ],
+    "id": "illageandspillage:magispeller",
+    "scale": 22,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 36,
+    "type": 2
+  },
+  {
+    "drops": [
+      "illageandspillage:spellbound_book"
+    ],
+    "id": "illageandspillage:spiritcaller",
+    "scale": 22,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 37,
+    "type": 2
+  },
+  {
+    "drops": [
+      "illageandspillage:bag_of_horrors"
+    ],
+    "id": "illageandspillage:freakager",
+    "scale": 22,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 38,
+    "type": 2
+  },
+  {
+    "drops": [
+      "twilightforest:fiery_blood",
+      "twilightforest:hydra_chop",
+      "twilightforest:hydra_trophy"
+    ],
+    "id": "twilightforest:hydra",
+    "scale": 5,
+    "y_offset": 6,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 39,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "twilightforest:knight_phantom_trophy",
+      "twilightforest:knightmetal_axe",
+      "twilightforest:knightmetal_pickaxe",
+      "twilightforest:knightmetal_sword",
+      "twilightforest:phantom_chestplate",
+      "twilightforest:phantom_helmet"
+    ],
+    "id": "twilightforest:knight_phantom",
+    "scale": 20,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 40,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "blue_skies:alchemist_trophy",
+      "blue_skies:loot_bag_alchemist"
+    ],
+    "id": "blue_skies:alchemist",
+    "scale": 24,
+    "y_offset": 11,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 41
+  },
+  {
+    "drops": [
+      "blue_skies:arachnarch_trophy",
+      "blue_skies:loot_bag_arachnarch"
+    ],
+    "id": "blue_skies:arachnarch",
+    "scale": 16,
+    "y_offset": -8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 42
+  },
+  {
+    "drops": [
+      "armageddon_mod:wither_relic",
+      "armageddon_mod:wither_spine",
+      "endrem:wither_eye#99%",
+      "loot_n_explore:wither_spine",
+      "minecraft:nether_star"
+    ],
+    "id": "minecraft:wither",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 43
+  },
+  {
+    "drops": [
+      "loot_n_explore:monarchs_crown",
+      "loot_n_explore:frozen_soul"
+    ],
+    "id": "loot_n_explore:frost_monarch",
+    "scale": 20,
+    "y_offset": 30,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 43.4,
+    "mod_versions": {
+      "1.21.1-fabric": "1.1.1+1.21.1",
+      "1.21.1-neoforge": "1.1.1"
+    }
+  },
+  {
+    "drops": [
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:ninja_boots#66%",
+      "confluence:ninja_chestplate#66%",
+      "confluence:ninja_helmet#66%",
+      "confluence:ninja_leggings#66%",
+      "confluence:silver_coin",
+      "confluence:slime_hook",
+      "confluence:solidifier",
+      "terra_curio:royal_gel",
+      "terra_entity:slimy_saddle",
+      "terra_entity:slime_staff#3%"
+    ],
+    "id": "terra_entity:king_slime",
+    "scale": 7,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 44,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:ninja_boots",
+      "confluence:ninja_chestplate",
+      "confluence:ninja_helmet",
+      "confluence:ninja_leggings",
+      "confluence:silver_coin",
+      "confluence:slime_hook",
+      "confluence:slime_staff",
+      "confluence:slimy_saddle",
+      "confluence:solidifier",
+      "terra_curio:royal_gel"
+    ],
+    "id": "confluence:king_slime",
+    "scale": 7,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 45,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:binoculars#3%",
+      "confluence:corrupt_seed",
+      "confluence:crimson_seed",
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_crimtane",
+      "confluence:raw_demonite",
+      "confluence:silver_coin",
+      "confluence:unholy_arrow",
+      "terra_curio:shield_of_cthulhu"
+    ],
+    "id": "terra_entity:eye_of_cthulhu",
+    "scale": 12,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 46,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:binoculars",
+      "confluence:corrupt_seed",
+      "confluence:crimson_seed",
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_crimtane",
+      "confluence:raw_demonite",
+      "confluence:silver_coin",
+      "confluence:unholy_arrow",
+      "terra_curio:shield_of_cthulhu"
+    ],
+    "id": "confluence:eye_of_cthulhu",
+    "scale": 12,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 47,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_demonite",
+      "confluence:shadow_scale",
+      "confluence:silver_coin",
+      "terra_curio:worm_scarf"
+    ],
+    "id": "terra_entity:eater_of_worlds",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 48,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:candy_apple",
+      "confluence:candy_cane",
+      "confluence:gold_coin",
+      "confluence:heart",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_demonite",
+      "confluence:shadow_scale",
+      "confluence:silver_coin",
+      "confluence:soulcerer_skill_book",
+      "terra_curio:worm_scarf"
+    ],
+    "id": "confluence:eater_of_worlds",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 49,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_crimtane",
+      "confluence:silver_coin",
+      "confluence:tissue_sample",
+      "terra_curio:brain_of_confusion"
+    ],
+    "id": "terra_entity:brain_of_cthulhu",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 50,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:gold_coin",
+      "confluence:lesser_healing_potion",
+      "confluence:raw_crimtane",
+      "confluence:silver_coin",
+      "confluence:soulcerer_skill_book",
+      "confluence:tissue_sample",
+      "terra_curio:brain_of_confusion"
+    ],
+    "id": "confluence:brain_of_cthulhu",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 51,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:bee_gun#33%",
+      "confluence:bee_keeper#33%",
+      "confluence:beenade",
+      "confluence:gold_coin",
+      "confluence:hive_wand",
+      "confluence:royal_wax",
+      "confluence:silver_coin",
+      "confluence:the_bees_knees#33%",
+      "minecraft:honey_bottle",
+      "terra_curio:hive_pack",
+      "terra_curio:honey_comb#33%",
+      "terra_entity:honeyed_goggles#11%"
+    ],
+    "id": "terra_entity:queen_bee",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 52,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:bee_gun",
+      "confluence:bee_keeper",
+      "confluence:beenade",
+      "confluence:gold_coin",
+      "confluence:hive_wand",
+      "confluence:honeyed_goggles",
+      "confluence:royal_wax",
+      "confluence:silver_coin",
+      "confluence:the_bees_knees",
+      "minecraft:honey_bottle",
+      "terra_curio:hive_pack",
+      "terra_curio:honey_comb"
+    ],
+    "id": "confluence:queen_bee",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 53,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:book_of_skulls#33%",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:silver_coin",
+      "confluence:skeletron_hand",
+      "terra_curio:bone_glove"
+    ],
+    "id": "terra_entity:skeletron",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 54,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:book_of_skulls",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:memory_of_bonebrand",
+      "confluence:silver_coin",
+      "confluence:skeletron_hand",
+      "terra_curio:bone_glove"
+    ],
+    "id": "confluence:skeletron",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 55,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:radio_thing#33%",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:silver_coin",
+      "confluence:weather_pain#25%",
+      "confluence:lucy_the_axe#25%",
+      "terra_entity:chester_staff#33%"
+    ],
+    "id": "terra_entity:deerclops",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 56,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:chester_staff",
+      "confluence:eye_laser_turret_staff",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:lucy_the_axe",
+      "confluence:radio_thing",
+      "confluence:silver_coin",
+      "confluence:weather_pain"
+    ],
+    "id": "confluence:deerclops",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 57,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "confluence:pwnhammer",
+      "terra_curio:warrior_emblem#25%",
+      "terra_curio:ranger_emblem#25%",
+      "terra_curio:sorcerer_emblem#25%",
+      "confluence:summoner_emblem#25%",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:breaker_blade#50%",
+      "terra_entity:firecracker#50%"
+    ],
+    "id": "terra_entity:wall_of_flesh",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 58,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.3"
+    }
+  },
+  {
+    "drops": [
+      "confluence:breaker_blade",
+      "confluence:firecracker",
+      "confluence:gold_coin",
+      "confluence:healing_potion",
+      "confluence:pwnhammer",
+      "confluence:soulcerer_skill_book",
+      "confluence:summoner_emblem",
+      "terra_curio:ranger_emblem",
+      "terra_curio:sorcerer_emblem",
+      "terra_curio:warrior_emblem"
+    ],
+    "id": "confluence:wall_of_flesh",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 59,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.2.11"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:zoranth_relic",
+      "armageddon_mod:zoranth_treasure_bag"
+    ],
+    "id": "armageddon_mod:zoranththe_forgotten_one",
+    "scale": 15,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 60,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "arthropocolypse:gilded_organ",
+      "arthropocolypse:gilded_scale"
+    ],
+    "id": "arthropocolypse:behemoth_desert_spider",
+    "scale": 12,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 61,
+    "mod_version": "1.0.6"
+  },
+  {
+    "drops": [
+      "ars_nouveau:wilden_tribute"
+    ],
+    "id": "ars_nouveau:wilden_boss",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 62,
+    "mod_versions": {
+      "1.21.1-neoforge": "5.13.5"
+    }
+  },
+  {
+    "id": "cataclysm:amethyst_crab",
+    "drops": [
+      "cataclysm:amethyst_crab_meat",
+      "cataclysm:amethyst_crab_shell"
+    ],
+    "scale": 15,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 63,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "remnant_bosses:ossukage_sword"
+    ],
+    "id": "remnant_bosses:ossukage",
+    "scale": 20,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://www.youtube.com/watch?v=8djzQBruLto&t=19s",
+    "position": 64,
+    "health": 800,
+    "armor": 0
+  },
+  {
+    "drops": [
+      "goety:forbidden_fragment#25%",
+      "goety:music_disc_apostle#25%",
+      "goety:treasure_pouch",
+      "minecraft:ancient_debris",
+      "minecraft:blaze_rod#70%",
+      "minecraft:book#70%",
+      "minecraft:enchanted_golden_apple",
+      "minecraft:netherite_ingot",
+      "minecraft:paper#70%"
+    ],
+    "id": "goety:apostle",
+    "scale": 23,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": true,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 65,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:music_disc_vizier#25%",
+      "goety:treasure_pouch",
+      "goetydelight:royal_cake_block#5%"
+    ],
+    "id": "goety:vizier",
+    "scale": 23,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 66,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "bosses_of_mass_destruction:blazing_eye",
+      "minecraft:ancient_debris"
+    ],
+    "id": "bosses_of_mass_destruction:gauntlet",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 67,
+    "mod_versions": {
+      "1.21.1-fabric": "1.10.2-1.21.1",
+      "1.21.1-neoforge": "1.3.3"
+    }
+  },
+  {
+    "drops": [
+      "irons_spellbooks:arcane_essence",
+      "irons_spellbooks:blank_rune#75%",
+      "irons_spellbooks:blood_staff#50%",
+      "irons_spellbooks:epic_ink#76%",
+      "irons_spellbooks:legendary_ink#76%",
+      "irons_spellbooks:necronomicon_spell_book#50%",
+      "irons_spellbooks:rare_ink#58%",
+      "irons_spellbooks:scroll"
+    ],
+    "id": "irons_spellbooks:dead_king",
+    "scale": 13,
+    "y_offset": 11,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 68,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1-3.16.3"
+    }
+  },
+  {
+    "drops": [
+      "minecells:boss_stem_cell",
+      "minecells:monster_cell",
+      "minecraft:diamond",
+      "minecraft:emerald",
+      "minecraft:gold_ingot"
+    ],
+    "id": "minecells:concierge",
+    "scale": 17,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 69,
+    "mod_versions": {
+      "1.21.1-fabric": "2.0.3"
+    }
+  },
+  {
+    "drops": [
+      "minecells:boss_stem_cell",
+      "minecells:guts",
+      "minecells:monster_cell",
+      "minecells:monsters_eye",
+      "minecells:sewer_calamari",
+      "minecraft:diamond",
+      "minecraft:emerald",
+      "minecraft:gold_ingot"
+    ],
+    "id": "minecells:conjunctivius",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "rotate_y": 180,
+    "position": 70,
+    "mod_versions": {
+      "1.21.1-fabric": "2.0.3"
+    }
+  },
+  {
+    "drops": [
+      "aether:silver_dungeon_key",
+      "minecraft:golden_sword"
+    ],
+    "id": "aether:valkyrie_queen",
+    "scale": 24,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 71,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.11",
+      "1.21.1-neoforge": "1.5.10"
+    }
+  },
+  {
+    "drops": [
+      "aether:cold_aercloud",
+      "deep_aether:brass_dungeon_key",
+      "deep_aether:floaty_scarf"
+    ],
+    "id": "deep_aether:eots_controller",
+    "scale": 20,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 72,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1-1.1.5.1"
+    }
+  },
+  {
+    "drops": [
+      "twilightforest:carminite",
+      "twilightforest:fiery_tears",
+      "twilightforest:ur_ghast_trophy"
+    ],
+    "id": "twilightforest:ur_ghast",
+    "scale": 3,
+    "y_offset": 6,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 73,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "twilightforest:alpha_yeti_fur",
+      "twilightforest:alpha_yeti_trophy",
+      "twilightforest:ice_bomb"
+    ],
+    "id": "twilightforest:alpha_yeti",
+    "scale": 10,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 74,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:packed_ice",
+      "minecraft:snowball",
+      "twilightforest:seeker_bow#50%",
+      "twilightforest:snow_queen_trophy",
+      "twilightforest:triple_bow#50%"
+    ],
+    "id": "twilightforest:snow_queen",
+    "scale": 22,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 75,
+    "mod_versions": {
+      "1.21.1-fabric": "4.8.796",
+      "1.21.1-neoforge": "4.8.3345",
+      "26.1-fabric": "4.9.823",
+      "26.1-neoforge": "4.9.3912"
+    }
+  },
+  {
+    "drops": [
+      "goety:treasure_pouch",
+      "minecraft:skeleton_skull#25%"
+    ],
+    "id": "goety:skull_lord",
+    "scale": 24,
+    "y_offset": -20,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 76,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "companions:old_cloth",
+      "companions:relic_gold"
+    ],
+    "id": "companions:sacred_pontiff",
+    "scale": 13,
+    "y_offset": 21,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 77,
+    "mod_versions": {
+      "1.21.1-fabric": "1.3.7",
+      "1.21.1-neoforge": "1.3.7"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:ender_eye",
+      "minecraft:ender_pearl"
+    ],
+    "id": "mutantmonsters:mutant_enderman",
+    "scale": 20,
+    "y_offset": 38,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 78,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "21.1.1",
+      "1.21.1-neoforge": "21.1.1",
+      "26.1-fabric": "26.1.3",
+      "26.1-neoforge": "26.1.3",
+      "26.2-fabric": "26.2.2",
+      "26.2-neoforge": "26.2.2",
+      "26.3-fabric": "26.3.1",
+      "26.3-neoforge": "26.3.1"
+    }
+  },
+  {
+    "drops": [
+      "goety:ectoplasm#50%",
+      "goety:forbidden_piece#3%",
+      "goety:treasure_pouch",
+      "goety:withered_manuscript",
+      "minecraft:blaze_rod#66%",
+      "minecraft:bone#66%",
+      "minecraft:netherite_scrap#66%",
+      "minecraft:wither_skeleton_skull#3%",
+      "goety:grave_dust",
+      "goety:music_disc_wither_necromancer#10%"
+    ],
+    "id": "goety:wither_necromancer",
+    "scale": 18,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 79,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "block_factorys_bosses:dragon_bone",
+      "block_factorys_bosses:dragon_skull"
+    ],
+    "id": "block_factorys_bosses:infernal_dragon",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 80,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.1.2"
+    }
+  },
+  {
+    "drops": [
+      "block_factorys_bosses:knight_sword"
+    ],
+    "id": "block_factorys_bosses:underworld_knight",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 81,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.1.2"
+    }
+  },
+  {
+    "drops": [
+      "alexsmobs:hemolymph_sac",
+      "alexsmobs:warped_muscle#70%"
+    ],
+    "id": "alexsmobs:warped_mosco",
+    "scale": 15,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 82,
+    "type": 2
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_adrenaline_rush",
+      "mutantmore:mutant_jungle_zombie_vine_seed"
+    ],
+    "id": "mutantmore:mutant_jungle_zombie",
+    "scale": 14,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 83,
+    "type": 2
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_forces_unknown",
+      "mutantmore:mutant_frozen_zombie_spikes"
+    ],
+    "id": "mutantmore:mutant_frozen_zombie",
+    "scale": 17,
+    "y_offset": 21,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 84,
+    "type": 2
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_aegis",
+      "mutantmore:mutant_husk_vocal_cords"
+    ],
+    "id": "mutantmore:mutant_husk",
+    "scale": 16,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 85,
+    "type": 2
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_adrenaline_rush",
+      "mutantmore:mutant_wither_skeleton_limb",
+      "mutantmore:mutant_wither_skeleton_pelvis",
+      "mutantmore:mutant_wither_skeleton_rib",
+      "mutantmore:mutant_wither_skeleton_shoulder_pad",
+      "mutantmore:mutant_wither_skeleton_skull"
+    ],
+    "id": "mutantmore:mutant_wither_skeleton",
+    "scale": 14,
+    "y_offset": 21,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 86,
+    "type": 2
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_adrenaline_rush",
+      "mutantmore:mutant_hoglin_tusk"
+    ],
+    "id": "mutantmore:mutant_hoglin",
+    "scale": 13,
+    "y_offset": 7,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 87,
+    "type": 2
+  },
+  {
+    "drops": [
+      "minecraft:blaze_powder",
+      "mutantmore:disc_fragment_aegis",
+      "mutantmore:mutant_blaze_core"
+    ],
+    "id": "mutantmore:mutant_blaze",
+    "scale": 14,
+    "y_offset": 23,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 88,
+    "type": 2
+  },
+  {
+    "drops": [
+      "aquamirae:dead_sea_scroll#60%",
+      "aquamirae:fin#60%",
+      "aquamirae:sharp_bones#60%",
+      "aquamirae:ship_graveyard_echo",
+      "aquamirae:spinefish#60%",
+      "aquamirae:treasure_pouch#85%"
+    ],
+    "id": "aquamirae:eel",
+    "scale": 13,
+    "y_offset": 16,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 89,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "7.2.13",
+      "1.21.1-neoforge": "7.2.13"
+    }
+  },
+  {
+    "drops": [
+      "aquamirae:frozen_key",
+      "aquamirae:salvager_helmet",
+      "aquamirae:treasure_pouch",
+      "aquamirae:music_disc_forsaken_drownage#10%"
+    ],
+    "id": "aquamirae:captain_cornelia",
+    "scale": 21,
+    "y_offset": 7,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 90,
+    "mod_versions": {
+      "1.21.1-fabric": "7.2.13",
+      "1.21.1-neoforge": "7.2.13"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:ender_dragon_relic",
+      "armageddon_mod:ender_dragon_treasurebag",
+      "irons_spellbooks:arcane_essence",
+      "irons_spellbooks:dragonskin",
+      "loot_n_explore:ender_dragon_scales",
+      "minecraft:dragon_egg"
+    ],
+    "id": "minecraft:ender_dragon",
+    "scale": 7,
+    "y_offset": -10,
+    "rotate_y": 180,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 91,
+    "legacy_y_offset": 0
+  },
+  {
+    "drops": [
+      "unusualend:ancient_shard",
+      "unusualend:golem_orb",
+      "unusualend:music_disc_endstone_golem_theme#50%"
+    ],
+    "id": "unusualend:endstone_golem",
+    "scale": 16,
+    "y_offset": 13,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 92,
+    "mod_versions": {
+      "1.21.1-neoforge": "2.3.1-neo"
+    }
+  },
+  {
+    "drops": [
+      "mutantmore:disc_fragment_forces_unknown",
+      "mutantmore:mutant_shulker_shell"
+    ],
+    "id": "mutantmore:mutant_shulker",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 93,
+    "type": 2
+  },
+  {
+    "drops": [
+      "bosses_of_mass_destruction:obsidian_heart",
+      "minecraft:obsidian",
+      "minecraft:purpur_block"
+    ],
+    "id": "bosses_of_mass_destruction:obsidilith",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 94,
+    "mod_versions": {
+      "1.21.1-fabric": "1.10.2-1.21.1",
+      "1.21.1-neoforge": "1.3.3"
+    }
+  },
+  {
+    "drops": [
+      "sleepy_hollows:lootbag"
+    ],
+    "id": "sleepy_hollows:horseman",
+    "scale": 19,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://github.com/Cursee-Development/Sleepy-Hollows/wiki/Introduction-&-First-Steps/",
+    "position": 95,
+    "mod_versions": {
+      "1.21.1-fabric": "1.1.2",
+      "1.21.1-neoforge": "1.1.2"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:elvenite_paladin_relic",
+      "armageddon_mod:elvenite_paladin_treasure_bag"
+    ],
+    "id": "armageddon_mod:the_elvenite_paladin",
+    "scale": 14,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 96,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "deeperdarker:soul_crystal"
+    ],
+    "id": "deeperdarker:stalker",
+    "scale": 16,
+    "y_offset": 28,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 97,
+    "mod_versions": {
+      "1.21.1-fabric": "1.3.3-plus-b",
+      "1.21.1-neoforge": "1.4.1"
+    }
+  },
+  {
+    "drops": [
+      "eternal_starlight:book",
+      "eternal_starlight:glistering_bow#8%",
+      "eternal_starlight:glistering_greatsword#8%",
+      "eternal_starlight:glistering_morning_star#8%",
+      "eternal_starlight:glistering_sword#8%",
+      "eternal_starlight:music_disc_optimized_option",
+      "eternal_starlight:orb_of_prophecy",
+      "eternal_starlight:seeking_eye#90%",
+      "minecraft:coal#90%",
+      "minecraft:gold_ingot#76%",
+      "minecraft:iron_ingot#76%"
+    ],
+    "id": "eternal_starlight:the_gatekeeper",
+    "scale": 30,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 98,
+    "mod_versions": {
+      "1.21.1-fabric": "0.9.1+1.21.1+fabric",
+      "1.21.1-neoforge": "0.9.1+1.21.1+neoforge"
+    }
+  },
+  {
+    "drops": [
+      "eternal_starlight:aethersent_ingot#16%",
+      "eternal_starlight:amaramber_arrow#30%",
+      "eternal_starlight:crescent_pendant",
+      "eternal_starlight:crescent_spear#75%",
+      "eternal_starlight:deepsilver_ingot#30%",
+      "eternal_starlight:glacite_shard#30%",
+      "eternal_starlight:lunar_berries#60%",
+      "eternal_starlight:moonring_bow",
+      "eternal_starlight:music_disc_fake_light#50%",
+      "eternal_starlight:music_disc_moonlight#50%",
+      "eternal_starlight:seeking_eye#60%",
+      "eternal_starlight:soul_dew",
+      "eternal_starlight:starlit_painting#50%",
+      "eternal_starlight:tangled_skull",
+      "eternal_starlight:tenacious_petal",
+      "eternal_starlight:tenacious_vine",
+      "eternal_starlight:thermal_springstone_ingot#30%",
+      "eternal_starlight:twining_armor_trim_smithing_template",
+      "eternal_starlight:wand_of_teleportation#75%",
+      "minecraft:arrow#45%",
+      "minecraft:coal#60%",
+      "minecraft:gold_ingot#45%",
+      "minecraft:iron_ingot#45%",
+      "minecraft:spectral_arrow#45%"
+    ],
+    "id": "eternal_starlight:lunar_monstrosity",
+    "scale": 20,
+    "y_offset": 44,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 99,
+    "mod_versions": {
+      "1.21.1-fabric": "0.9.1+1.21.1+fabric",
+      "1.21.1-neoforge": "0.9.1+1.21.1+neoforge"
+    }
+  },
+  {
+    "drops": [
+      "eternal_starlight:aethersent_ingot#16%",
+      "eternal_starlight:amaramber_arrow#30%",
+      "eternal_starlight:deepsilver_ingot#30%",
+      "eternal_starlight:energy_sword#75%",
+      "eternal_starlight:forge_armor_trim_smithing_template",
+      "eternal_starlight:glacite_shard#30%",
+      "eternal_starlight:lunar_berries#60%",
+      "eternal_starlight:music_disc_mechanical_fossil#50%",
+      "eternal_starlight:oxidized_alloy_furnace",
+      "eternal_starlight:oxidized_golem_steel_ingot",
+      "eternal_starlight:seeking_eye#60%",
+      "eternal_starlight:starlit_painting#50%",
+      "eternal_starlight:thermal_springstone_ingot#30%",
+      "minecraft:arrow#45%",
+      "minecraft:coal#60%",
+      "minecraft:gold_ingot#45%",
+      "minecraft:iron_ingot#45%",
+      "minecraft:spectral_arrow#45%"
+    ],
+    "id": "eternal_starlight:starlight_golem",
+    "scale": 24,
+    "y_offset": 30,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 100,
+    "mod_versions": {
+      "1.21.1-fabric": "0.9.1+1.21.1+fabric",
+      "1.21.1-neoforge": "0.9.1+1.21.1+neoforge"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:vaedric_the_fallen_wanderer_relic",
+      "armageddon_mod:vaedric_treasure_bag"
+    ],
+    "id": "armageddon_mod:vaedricthe_fallen_wanderer",
+    "scale": 14,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 101,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "id": "terramity:gob",
+    "drops": [
+      "minecraft:diamond#36%",
+      "minecraft:gold_ingot",
+      "terramity:belt_of_the_gnome_king#33%",
+      "terramity:dimlite_upgrade_smithing_template#50%",
+      "terramity:gobs_claymore#33%",
+      "terramity:gobs_gilded_hat_helmet#33%",
+      "terramity:iridescent_shard#36%",
+      "terramity:lost_soul",
+      "terramity:music_sheet_of_the_gnome_king",
+      "terramity:onyx#36%",
+      "terramity:ruby#36%",
+      "terramity:sapphire#36%",
+      "terramity:topaz#36%",
+      "terramity:virentium_upgrade_smithing_template#50%"
+    ],
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 102
+  },
+  {
+    "drops": [
+      "rediscovered:red_dragon_egg"
+    ],
+    "id": "rediscovered:red_dragon",
+    "scale": 7,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 103,
+    "mod_versions": {
+      "26.1-neoforge": "2.2.1"
+    }
+  },
+  {
+    "drops": [
+      "dungeonnowloading:chaotic_hexahedron",
+      "dungeonnowloading:great_experience_bottle",
+      "dungeonnowloading:spawner_blade#25%",
+      "dungeonnowloading:spawner_fragment",
+      "dungeonnowloading:spawner_frame#50%",
+      "minecraft:diamond"
+    ],
+    "id": "dungeonnowloading:chaos_spawner",
+    "scale": 12,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 104
+  },
+  {
+    "drops": [
+      "mythsandlegends:tenebrite_shard#20%",
+      "mythsandlegends:music_disc_cursed_rider#5%"
+    ],
+    "id": "mythsandlegends:black_charro",
+    "scale": 25,
+    "y_offset": -25,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 105,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.1.0"
+    }
+  },
+  {
+    "drops": [
+      "ancient_elements:boss_disc#30%",
+      "ancient_elements:ruined_remnant",
+      "ancient_elements:sanctum_shard#30%"
+    ],
+    "id": "ancient_elements:ancient_elemental",
+    "scale": 20,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 106,
+    "type": 2
+  },
+  {
+    "drops": [
+      "dungeonnowloading:combustion_cell",
+      "dungeonnowloading:great_experience_bottle",
+      "dungeonnowloading:music_disc_clash_of_duality_boros",
+      "dungeonnowloading:redstone_suppressor",
+      "minecraft:diamond"
+    ],
+    "id": "dungeonnowloading:fairkeeper_boros",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 107
+  },
+  {
+    "drops": [
+      "dungeonnowloading:catalyzed_redstone",
+      "dungeonnowloading:great_experience_bottle",
+      "dungeonnowloading:music_disc_clash_of_duality_ouros",
+      "dungeonnowloading:redstone_chip",
+      "minecraft:diamond"
+    ],
+    "id": "dungeonnowloading:fairkeeper_ouros",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 108
+  },
+  {
+    "drops": [
+      "alexsmobs:void_worm_eye",
+      "alexsmobs:void_worm_mandible"
+    ],
+    "id": "alexsmobs:void_worm",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 109
+  },
+  {
+    "drops": [
+      "armageddon_mod:bringer_of_doom_relic",
+      "armageddon_mod:the_bringer_of_doom_treasure_bag"
+    ],
+    "id": "armageddon_mod:bringer_of_doom",
+    "scale": 15,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 110,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:the_calamities_relic_1",
+      "armageddon_mod:the_calamities_treasure_bag"
+    ],
+    "id": "armageddon_mod:the_discord",
+    "scale": 14,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 111,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:sanghor_lord_of_blood_treasure_bag",
+      "armageddon_mod:sanghor_lord_of_the_blood_relic"
+    ],
+    "id": "armageddon_mod:sanghor_lord_of_blood",
+    "scale": 10,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 112,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "born_in_chaos_v1:bagof_candy",
+      "born_in_chaos_v1:lord_pumpkinheads_hat_helmet",
+      "born_in_chaos_v1:lord_pumpkinheads_lamp#50%",
+      "born_in_chaos_v1:magical_holiday_candy",
+      "born_in_chaos_v1:pumpkin_bullet",
+      "born_in_chaos_v1:pumpkinhandgun",
+      "born_in_chaos_v1:smoldering_infernal_ember",
+      "born_in_chaos_v1:soulbane"
+    ],
+    "id": "born_in_chaos_v1:lord_pumpkinhead",
+    "scale": 19,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 113,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.7.2"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:arkenstone",
+      "soulsweapons:lord_soul_rose",
+      "soulsweapons:nightfall",
+      "soulsweapons:soul_ingot"
+    ],
+    "id": "soulsweapons:returning_knight",
+    "scale": 10,
+    "y_offset": 52,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 114,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:darkin_blade",
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart"
+    ],
+    "id": "soulsweapons:accursed_lord_boss",
+    "scale": 10,
+    "y_offset": 19,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 115,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:dawnbreaker",
+      "soulsweapons:lord_soul_day_stalker"
+    ],
+    "id": "soulsweapons:day_stalker",
+    "scale": 11,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 116,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:forlorn_scythe",
+      "soulsweapons:lord_soul_night_prowler",
+      "soulsweapons:soul_reaper"
+    ],
+    "id": "soulsweapons:night_prowler",
+    "scale": 11,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 117,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:netherite_upgrade_smithing_template",
+      "soulsweapons:blood_vial_recipe_page",
+      "soulsweapons:chaos_crown",
+      "soulsweapons:chaos_robes",
+      "soulsweapons:lord_soul_void",
+      "soulsweapons:withered_wabbajack"
+    ],
+    "id": "soulsweapons:chaos_monarch",
+    "scale": 11,
+    "y_offset": 28,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 118,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "soulsweapons:essence_of_luminescence",
+      "soulsweapons:lord_soul_white",
+      "soulsweapons:moonlight_greatsword",
+      "soulsweapons:moonstone"
+    ],
+    "id": "soulsweapons:moonknight",
+    "scale": 10,
+    "y_offset": 52,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 119,
+    "mod_versions": {
+      "1.21.1-fabric": "1.4.8-1.21.1-fabric"
+    }
+  },
+  {
+    "drops": [
+      "adventurez:blackstone_golem_heart",
+      "adventurez:gilded_netherite_fragment#70%",
+      "minecraft:ancient_debris#25%",
+      "minecraft:blackstone",
+      "minecraft:netherite_scrap#25%"
+    ],
+    "id": "adventurez:blackstone_golem",
+    "scale": 13,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://globox1997.github.io/wiki/mods/AdventureZ/Structures/Blackstone_Altar/",
+    "position": 120,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.2"
+    }
+  },
+  {
+    "drops": [
+      "archaion:echo_mace_upgrade_smithing_template",
+      "archaion:echo_charge"
+    ],
+    "id": "archaion:last_of_deepslate",
+    "scale": 8,
+    "y_offset": 5,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 120.5,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1-1.4.4",
+      "26.1-neoforge": "26.1.2-1.4.3"
+    }
+  },
+  {
+    "drops": [
+      "aether:gold_dungeon_key",
+      "aether:sun_altar"
+    ],
+    "id": "aether:sun_spirit",
+    "scale": 16,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 121,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.11",
+      "1.21.1-neoforge": "1.5.10"
+    }
+  },
+  {
+    "drops": [
+      "minecraft:diamond#36%",
+      "terramity:accursed_soul",
+      "terramity:cosmilite_upgrade_smithing_template#50%",
+      "terramity:evil_king_armor_boots#25%",
+      "terramity:evil_king_armor_chestplate#25%",
+      "terramity:evil_king_armor_helmet#25%",
+      "terramity:evil_king_armor_leggings#25%",
+      "terramity:gaianite_cluster",
+      "terramity:giant_sniffers_hoof#33%",
+      "terramity:guided_energy_blast#33%",
+      "terramity:hermit_bean",
+      "terramity:iridescent_shard#36%",
+      "terramity:music_sheet_of_the_legendary_super_sniffer",
+      "terramity:onyx#36%",
+      "terramity:ruby#36%",
+      "terramity:sapphire#36%",
+      "terramity:super_sniffers_pelt#33%",
+      "terramity:topaz#36%",
+      "terramity:virentium_upgrade_smithing_template#50%"
+    ],
+    "id": "terramity:super_sniffer",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 122
+  },
+  {
+    "drops": [
+      "adventurez:prime_eye"
+    ],
+    "id": "adventurez:the_eye",
+    "scale": 15,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://globox1997.github.io/wiki/mods/AdventureZ/Structures/Eye_Shrine/",
+    "position": 123,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:treasure_pouch",
+      "minecraft:emerald"
+    ],
+    "id": "goety:minister",
+    "scale": 23,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 124,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:treasure_pouch",
+      "minecraft:cobblestone",
+      "minecraft:diamond",
+      "minecraft:redstone"
+    ],
+    "id": "goety:hostile_redstone_golem",
+    "scale": 14,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 125,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:music_disc_rm#25%",
+      "goety:treasure_pouch",
+      "minecraft:cobblestone",
+      "minecraft:diamond_block",
+      "minecraft:emerald",
+      "minecraft:redstone_block"
+    ],
+    "id": "goety:hostile_redstone_monstrosity",
+    "scale": 10,
+    "y_offset": 25,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 126,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "id": "yo_trash:boss",
+    "drops": [
+      "yo_trash:very_stinking_trash_can#75%",
+      "yo_trash:music_disc_boss_battle#35%",
+      "yo_trash:music_disc_boss_battle_2#35%",
+      "yo_trash:super_gas_mask",
+      "yo_trash:basketball_stick",
+      "yo_relics:fire_spellbook#33%",
+      "yo_relics:nature_spellbook#33%"
+    ],
+    "scale": 24,
+    "y_offset": 34,
+    "broken_model": false,
+    "rotate_y": 0,
+    "additional_info": false,
+    "position": 127,
+    "mod_version": "1.0.0"
+  },
+  {
+    "drops": [
+      "cataclysm:infernal_forge",
+      "cataclysm:lava_power_cell",
+      "cataclysm:monstrous_horn",
+      "cataclysm:music_disc_netherite_monstrosity#10%",
+      "lendersdelight:netherite_monstrosity_meat",
+      "traveloptics:infernal_devastator#45%",
+      "traveloptics:pyro_spellweave_ingot"
+    ],
+    "id": "cataclysm:netherite_monstrosity",
+    "scale": 9,
+    "y_offset": 18,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 128,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "armageddon_mod:zoranth_newborn_of_the_zenith_relic",
+      "armageddon_mod:zoranth_newborn_of_the_zenith_treasure_bag"
+    ],
+    "id": "armageddon_mod:zoranth_newborn_of_the_zenith",
+    "scale": 14,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 129,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "id": "eeeabsmobs:relic_earthshaker",
+    "drops": [
+      "eeeabsmobs:ancient_drive_crystal",
+      "eeeabsmobs:boundary_brick"
+    ],
+    "scale": 16,
+    "y_offset": 26,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 130,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-fabric": "1.0.2",
+      "1.21.1-neoforge": "1.0.2"
+    }
+  },
+  {
+    "id": "eeeabsmobs:relic_annihilator",
+    "drops": [
+      "eeeabsmobs:ancient_drive_crystal",
+      "eeeabsmobs:boundary_brick",
+      "eeeabsmobs:relicron_upgrade_smithing_template#2.5%",
+      "eeeabsmobs:chain_gear"
+    ],
+    "scale": 18,
+    "y_offset": 34,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 131,
+    "mod_versions": {
+      "1.21.1-fabric": "1.0.2",
+      "1.21.1-neoforge": "1.0.2"
+    }
+  },
+  {
+    "id": "eeeabsmobs:realm_warden",
+    "drops": [
+      "eeeabsmobs:ancient_drive_crystal",
+      "eeeabsmobs:boundary_brick",
+      "eeeabsmobs:relicron_upgrade_smithing_template#2.5%",
+      "eeeabsmobs:guardian_cube",
+      "eeeabsmobs:realm_warden_theme_music_disc#50%"
+    ],
+    "scale": 14,
+    "y_offset": 26,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 132,
+    "mod_versions": {
+      "1.21.1-fabric": "1.0.2",
+      "1.21.1-neoforge": "1.0.2"
+    }
+  },
+  {
+    "drops": [
+      "fdbosses:chesed_trophy",
+      "fdbosses:lightning_core",
+      "fdbosses:phase_sphere"
+    ],
+    "id": "fdbosses:chesed",
+    "scale": 15,
+    "y_offset": 2,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 133,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2"
+    }
+  },
+  {
+    "drops": [
+      "fdbosses:fire_and_ice_core",
+      "fdbosses:malkuth_fist",
+      "fdbosses:malkuth_trophy"
+    ],
+    "id": "fdbosses:malkuth",
+    "scale": 15,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 134,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2"
+    }
+  },
+  {
+    "drops": [
+      "fdbosses:divine_gear",
+      "fdbosses:geburah_trophy",
+      "fdbosses:justice_core",
+      "fdbosses:polished_justicestone"
+    ],
+    "id": "fdbosses:geburah",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": true,
+    "position": 135,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:nature_crystal"
+    ],
+    "id": "legendary_monsters:overgrown_colossus",
+    "scale": 19,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 136,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:crystal_of_sandstorm"
+    ],
+    "id": "legendary_monsters:dune_sentinel",
+    "scale": 12,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 137,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:dinosaur_bone"
+    ],
+    "id": "legendary_monsters:skeletosaurus",
+    "scale": 10,
+    "y_offset": 13,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 138,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:withered_bone"
+    ],
+    "id": "legendary_monsters:withered_abomination",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 139,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:anchor_handle"
+    ],
+    "id": "legendary_monsters:ancient_guardian",
+    "scale": 18,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 140,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:lava_eaters_skin"
+    ],
+    "id": "legendary_monsters:lava_eater",
+    "scale": 17,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 141,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:frozen_rune"
+    ],
+    "id": "legendary_monsters:frostbitten_golem",
+    "scale": 18,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 142,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:chorus_crystal"
+    ],
+    "id": "legendary_monsters:endersent",
+    "scale": 12,
+    "y_offset": 34,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 143,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:large_shulker_shell",
+      "minecraft:shulker_shell"
+    ],
+    "id": "legendary_monsters:shulker_mimic",
+    "scale": 18,
+    "y_offset": 11,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 144,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:corrupted_soul",
+      "legendary_monsters:soul_great_sword"
+    ],
+    "id": "legendary_monsters:posessed_paladin",
+    "scale": 16,
+    "y_offset": 6,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 145,
+    "type": 2,
+    "legacy_y_offset": 20,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:air_rune",
+      "legendary_monsters:atmospheric_boots"
+    ],
+    "id": "legendary_monsters:cloud_golem",
+    "scale": 16,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 146,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "legendary_monsters:portal_shard"
+    ],
+    "id": "legendary_monsters:the_obliterator",
+    "scale": 14,
+    "y_offset": 21,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 147,
+    "legacy_y_offset": 32,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "knightquest:chaotic_essence",
+      "knightquest:music_disc_the_architect_of_chaos#10%"
+    ],
+    "id": "knightquest:netherman",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 148,
+    "mod_versions": {
+      "1.21.1-fabric": "1.9.4",
+      "1.21.1-neoforge": "1.9.4"
+    }
+  },
+  {
+    "drops": [
+      "aether:blue_aercloud",
+      "lost_aether_content:platinum_key"
+    ],
+    "id": "lost_aether_content:aerwhale_king",
+    "scale": 5,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 149,
+    "mod_version": "1.2.3"
+  },
+  {
+    "id": "cataclysm:ender_golem",
+    "drops": [
+      "cataclysm:void_core"
+    ],
+    "scale": 16,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 150,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:gauntlet_of_guard",
+      "cataclysm:music_disc_ender_guardian#10%",
+      "lendersdelight:ender_guardian_crystal",
+      "traveloptics:void_spellweave_ingot",
+      "traveloptics:voidstrike_reaper#40%"
+    ],
+    "id": "cataclysm:ender_guardian",
+    "scale": 15,
+    "y_offset": 22,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 151,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "call_of_yucutan:elder_bone",
+      "call_of_yucutan:fragment_of_death"
+    ],
+    "id": "call_of_yucutan:ah_puch",
+    "scale": 13,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 152,
+    "mod_version": "1.0.13"
+  },
+  {
+    "drops": [
+      "call_of_yucutan:ancient_gold_ingot",
+      "call_of_yucutan:fragment_of_rebirth"
+    ],
+    "id": "call_of_yucutan:kukulkan",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 153,
+    "mod_version": "1.0.13"
+  },
+  {
+    "drops": [
+      "goety:ectoplasm",
+      "goety:shadow_essence",
+      "minecraft:ender_pearl",
+      "goety:music_disc_enderman#2.5%"
+    ],
+    "id": "goety:wight",
+    "scale": 17,
+    "y_offset": 17,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 154,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "graveyard:black_bone_staff#20%",
+      "graveyard:cyan_bone_staff#20%",
+      "graveyard:purple_bone_staff#20%",
+      "graveyard:red_bone_staff#20%",
+      "graveyard:white_bone_staff#20%"
+    ],
+    "id": "graveyard:lich",
+    "scale": 14,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://modrinth.com/mod/the-graveyard-forge#:~:text=How%20to%20summon%20the%20Corrupted%20Champion%3A",
+    "position": 155,
+    "mod_versions": {
+      "1.21.1-fabric": "4.0.1+mc1.21.1",
+      "1.21.1-neoforge": "4.0.1+mc1.21.1",
+      "26.1-fabric": "4.0.0+mc26.1.2",
+      "26.1-neoforge": "4.0.0+mc26.1.2",
+      "26.2-fabric": "4.0.0+mc26.2",
+      "26.2-neoforge": "4.0.0+mc26.2",
+      "26.3-fabric": "4.0.0+mc26.3",
+      "26.3-neoforge": "4.0.0+mc26.3"
+    }
+  },
+  {
+    "drops": [
+      "alexscaves:tectonic_shard",
+      "traveloptics:gauntlet_of_extinction#45%"
+    ],
+    "id": "alexscaves:luxtructosaurus",
+    "scale": 5,
+    "y_offset": 5,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 156
+  },
+  {
+    "drops": [
+      "armageddon_mod:nyxaris_the_veil_of_oblivion_relic",
+      "armageddon_mod:nyxaris_the_veil_of_oblivion_treasure_bag"
+    ],
+    "id": "armageddon_mod:nyxaris_the_veil_of_oblivion",
+    "scale": 14,
+    "y_offset": 13,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 157,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.3.0"
+    }
+  },
+  {
+    "drops": [
+      "netherman:manipulator_stick",
+      "netherman:music_disc_azazel",
+      "netherman:music_disc_boss",
+      "netherman:chance_totem",
+      "minecraft:totem_of_undying",
+      "netherman:note",
+      "netherman:azazel_trophy",
+      "minecraft:diamond",
+      "minecraft:netherite_scrap",
+      "minecraft:enchanted_golden_apple",
+      "netherman:nether_spawner"
+    ],
+    "id": "netherman:azazel",
+    "scale": 6,
+    "y_offset": 9,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 158,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.1.4.12"
+    }
+  },
+  {
+    "id": "netherman:azazel_human",
+    "drops": [
+      "netherman:azazel_spear",
+      "netherman:music_disc_quar",
+      "netherman:music_disc_sacred",
+      "netherman:music_disc_maze",
+      "netherman:chance_totem",
+      "netherman:azazel_shield",
+      "netherman:azazel_chestplate",
+      "netherman:azazel_helmet",
+      "netherman:azazel_leggings",
+      "netherman:azazel_boots",
+      "netherman:azazel_trophy",
+      "minecraft:diamond",
+      "minecraft:milk_bucket",
+      "minecraft:netherite_scrap",
+      "minecraft:enchanted_golden_apple"
+    ],
+    "scale": 7,
+    "y_offset": 50,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 159,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.1.4.12"
+    }
+  },
+  {
+    "id": "cataclysm:the_prowler",
+    "drops": [
+      "minecraft:redstone",
+      "minecraft:iron_ingot"
+    ],
+    "scale": 20,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 160,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:music_disc_the_harbinger#10%",
+      "cataclysm:witherite_block",
+      "traveloptics:harbingers_wrath#45%",
+      "traveloptics:last_glow#40%"
+    ],
+    "id": "cataclysm:the_harbinger",
+    "scale": 12,
+    "y_offset": 20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 161,
+    "legacy_y_offset": 16,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "id": "cataclysm:wadjet",
+    "drops": [
+      "cataclysm:ancient_metal_ingot"
+    ],
+    "scale": 16,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 162,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "id": "cataclysm:kobolediator",
+    "drops": [
+      "cataclysm:kobolediator_skull",
+      "cataclysm:koboleton_bone",
+      "cataclysm:ancient_metal_ingot"
+    ],
+    "scale": 12,
+    "y_offset": 16,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 163,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:ancient_metal_block",
+      "cataclysm:music_disc_ancient_remnant#10%",
+      "cataclysm:remnant_skull",
+      "cataclysm:sandstorm_in_a_bottle",
+      "cataclysm_spellbooks:desert_spell_book#50%",
+      "traveloptics:desert_jewel_fragment#40%",
+      "traveloptics:scourge_of_the_sands#45%"
+    ],
+    "id": "cataclysm:ancient_remnant",
+    "scale": 7,
+    "y_offset": 14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 164,
+    "legacy_y_offset": 7,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "witherstormmod:withered_nether_star"
+    ],
+    "id": "witherstormmod:wither_storm",
+    "scale": 17,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 165,
+    "mod_version": "4.2.1"
+  },
+  {
+    "drops": [
+      "witherstormmod:command_block_book"
+    ],
+    "id": "witherstormmod:withered_symbiont",
+    "scale": 11,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 166,
+    "mod_version": "4.2.1"
+  },
+  {
+    "id": "cataclysm:coralssus",
+    "drops": [
+      "cataclysm:coral_chunk"
+    ],
+    "scale": 15,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 167,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "id": "cataclysm:clawdian",
+    "drops": [
+      "cataclysm:chitin_claw",
+      "cataclysm:lacrima"
+    ],
+    "scale": 14,
+    "y_offset": 34,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 168,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:abyssal_egg",
+      "cataclysm:music_disc_the_leviathan#10%",
+      "cataclysm:tidal_claws",
+      "cataclysm_spellbooks:leviathans_blessing#30%",
+      "goety_cataclysm:abyss_essence",
+      "lendersdelight:leviathan",
+      "traveloptics:abyssal_spellweave_ingot",
+      "traveloptics:abyssal_tentacle#40%",
+      "traveloptics:abyssal_tidecaller#22%",
+      "traveloptics:archive_of_abyssal_secrets#22%"
+    ],
+    "id": "cataclysm:the_leviathan",
+    "scale": 6,
+    "y_offset": -20,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 169,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "id": "cataclysm:coral_golem",
+    "drops": [
+      "cataclysm:crystallized_coral_fragments"
+    ],
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 170,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "goety:music_disc_enderman#10%",
+      "goety:treasure_pouch",
+      "minecraft:ender_pearl"
+    ],
+    "id": "goety:endersent",
+    "scale": 11,
+    "y_offset": 33,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 171,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "goety:music_disc_keeper#10%",
+      "goety:treasure_pouch",
+      "goety:void_echo"
+    ],
+    "id": "goety:ender_keeper",
+    "scale": 12,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "wiki_link": "https://discord.com/channels/960328666670313503/960328667630813216/1361967475356602530/",
+    "position": 172,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.2.2"
+    }
+  },
+  {
+    "drops": [
+      "irons_spellbooks:arcane_essence",
+      "irons_spellbooks:betrayer_signet#50%",
+      "irons_spellbooks:cinder_essence",
+      "irons_spellbooks:decrepit_key",
+      "irons_spellbooks:decrepit_scythe#50%",
+      "irons_spellbooks:divine_soulshard"
+    ],
+    "id": "irons_spellbooks:fire_boss",
+    "scale": 13,
+    "y_offset": 8,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 173,
+    "mod_versions": {
+      "1.21.1-neoforge": "1.21.1-3.16.3"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:essence_of_the_storm",
+      "cataclysm:lacrima",
+      "cataclysm:music_disc_scylla#10%",
+      "lendersdelight:scylla_snake"
+    ],
+    "id": "cataclysm:scylla",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 174,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "dungeons_and_combat:armor_plate#86%",
+      "dungeons_and_combat:cursed_soul",
+      "dungeons_and_combat:estus_flask#75%",
+      "dungeons_and_combat:kamath_music_disc",
+      "dungeons_and_combat:steel_ingot#90%",
+      "minecraft:bone#92%"
+    ],
+    "id": "dungeons_and_combat:kamath",
+    "scale": 18,
+    "y_offset": 15,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 175
+  },
+  {
+    "id": "cataclysm:aptrgangr",
+    "drops": [
+      "minecraft:bone",
+      "cataclysm:strange_key",
+      "minecraft:rotten_flesh",
+      "cataclysm:black_steel_nugget",
+      "cataclysm:black_steel_ingot"
+    ],
+    "scale": 14,
+    "y_offset": 28,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 176,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:cursium_ingot",
+      "cataclysm:music_disc_maledictus#10%",
+      "lendersdelight:maledictus_heart",
+      "traveloptics:cursed_wraithblade#22%",
+      "traveloptics:echo_winglet#40%",
+      "traveloptics:the_accused_codex#22%"
+    ],
+    "id": "cataclysm:maledictus",
+    "scale": 12,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 177,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "terramity:chthonic_cursemark#20%",
+      "terramity:conductite_upgrade_smithing_template#33%",
+      "terramity:dimlite_nugget",
+      "terramity:energized_core#20%",
+      "terramity:giant_dungeon_slab#20%",
+      "terramity:guardian_grimoire#20%",
+      "terramity:guardians_hand#20%",
+      "terramity:hellspec_upgrade_smithing_template#33%",
+      "terramity:lost_soul",
+      "terramity:music_sheet_of_the_trial_guardian",
+      "terramity:perish_staff",
+      "terramity:spire_key",
+      "terramity:spiteful_soul",
+      "terramity:void_upgrade_smithing_template#33%"
+    ],
+    "id": "terramity:trial_guardian",
+    "scale": 11,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 178
+  },
+  {
+    "drops": [
+      "dungeons_and_combat:blessed_amulet#50%",
+      "dungeons_and_combat:blessed_gold_ingot#90%",
+      "dungeons_and_combat:divine_blood_vial#80%",
+      "dungeons_and_combat:essence_of_sunleia",
+      "dungeons_and_combat:estus_flask#75%",
+      "dungeons_and_combat:horus_klauen",
+      "dungeons_and_combat:horuso_feather#75%",
+      "dungeons_and_combat:solar_emblem#75%",
+      "dungeons_and_combat:sunleia_hand",
+      "dungeons_and_combat:sunleia_music_disc",
+      "dungeons_and_combat:sunrise_sword"
+    ],
+    "id": "dungeons_and_combat:sunleia",
+    "scale": 18,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 179
+  },
+  {
+    "id": "cataclysm:ignited_revenant",
+    "drops": [
+      "cataclysm:burning_ashes"
+    ],
+    "scale": 22,
+    "y_offset": 30,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 180,
+    "type": 2,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "cataclysm:ignitium_ingot",
+      "cataclysm:music_disc_ignis#10%",
+      "lendersdelight:ignis",
+      "traveloptics:chronicles_of_the_firelord#22%",
+      "traveloptics:flame_tempered_handguard#40%",
+      "traveloptics:flames_of_eldritch#22%"
+    ],
+    "id": "cataclysm:ignis",
+    "scale": 15,
+    "y_offset": 10,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 181,
+    "legacy_y_offset": 20,
+    "mod_versions": {
+      "1.21.1-neoforge": "3.33"
+    }
+  },
+  {
+    "drops": [
+      "darkdoppelganger:doppelganger_ring#33%",
+      "darkdoppelganger:elder_necklace#33%",
+      "darkdoppelganger:summons_necklace#33%",
+      "irons_spellbooks:scroll",
+      "minecraft:diamond_block",
+      "minecraft:echo_shard",
+      "minecraft:nether_star"
+    ],
+    "id": "darkdoppelganger:dark_doppelganger",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": true,
+    "additional_info": false,
+    "position": 182,
+    "health": 1800,
+    "armor": 10,
+    "mod_versions": {
+      "1.21.1-neoforge": "4.5.1-1.21.1"
+    }
+  },
+  {
+    "drops": [
+      "mofus_better_end_:endermite_queen_claw",
+      "mofus_better_end_:endermite_queen_scale",
+      "mofus_better_end_:mite_queen_soul"
+    ],
+    "id": "mofus_better_end_:endermite_queen",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 183
+  },
+  {
+    "drops": [
+      "mofus_better_end_:eye_guardian_angel_eye"
+    ],
+    "id": "mofus_better_end_:eye_guardian",
+    "scale": 7,
+    "y_offset": 26,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 184
+  },
+  {
+    "drops": [
+      "minecraft:feather",
+      "minecraft:gold_ingot",
+      "terramity:angel_feather",
+      "terramity:archangel_halo",
+      "terramity:music_sheet_of_cleansing#33%"
+    ],
+    "id": "terramity:virtue",
+    "scale": 11,
+    "y_offset": -16,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 185
+  },
+  {
+    "drops": [
+      "terramity:antiprism",
+      "terramity:chthonic_shell_casing#40%",
+      "terramity:fortunes_favor",
+      "terramity:gold_medal",
+      "terramity:gundalfs_hat_helmet#20%",
+      "terramity:iridium_chunk",
+      "terramity:malediction_bracelets#40%",
+      "terramity:music_sheet_of_the_shadow_wizards",
+      "terramity:occult_fabric",
+      "terramity:swag_glasses"
+    ],
+    "id": "terramity:gundalf",
+    "scale": 11,
+    "y_offset": 6,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 186
+  },
+  {
+    "drops": [
+      "terramity:antiprism",
+      "terramity:black_matter",
+      "terramity:conductite_upgrade_smithing_template",
+      "terramity:dragon_band#50%",
+      "terramity:hellspec_upgrade_smithing_template",
+      "terramity:hermit_bean",
+      "terramity:iridium_chunk",
+      "terramity:kamehameha#50%",
+      "terramity:music_sheet_of_the_omnipotent_ultra_sniffer",
+      "terramity:prismatic_jewel",
+      "terramity:spectral_soul",
+      "terramity:ultra_sniffer_fur#50%",
+      "terramity:ultra_sniffers_pelt#50%",
+      "terramity:void_upgrade_smithing_template"
+    ],
+    "id": "terramity:ultra_sniffer",
+    "scale": 11,
+    "y_offset": 12,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 187
+  },
+  {
+    "drops": [
+      "minecraft:dragon_egg"
+    ],
+    "id": "adventurez:void_shadow",
+    "scale": 5,
+    "y_offset": 37,
+    "broken_model": false,
+    "additional_info": true,
+    "position": 188,
+    "mod_versions": {
+      "1.21.1-fabric": "1.5.2"
+    }
+  },
+  {
+    "drops": [],
+    "id": "mofus_better_end_:forgotten_litch",
+    "scale": 15,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 189
+  },
+  {
+    "drops": [
+      "mofus_better_end_:disc_piece_1",
+      "mofus_better_end_:litch_pendolum"
+    ],
+    "id": "mofus_better_end_:reborn_litch",
+    "scale": 10,
+    "y_offset": 26,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 190
+  },
+  {
+    "drops": [
+      "callfromthedepth_:agonysoul",
+      "callfromthedepth_:greatsoulessence"
+    ],
+    "id": "callfromthedepth_:agonysoul",
+    "scale": 15,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 191
+  },
+  {
+    "drops": [
+      "callfromthedepth_:energyinfernopowder",
+      "callfromthedepth_:greatsoulessence",
+      "callfromthedepth_:soulofsorrow"
+    ],
+    "id": "callfromthedepth_:injured_ancient_guard",
+    "scale": 15,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 192
+  },
+  {
+    "drops": [
+      "callfromthedepth_:greatsoulessence",
+      "callfromthedepth_:lost_harmony",
+      "callfromthedepth_:soulofabyss"
+    ],
+    "id": "callfromthedepth_:deepdarkestspawn",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 193
+  },
+  {
+    "drops": [
+      "irons_spellbooks:arcane_essence",
+      "irons_spellbooks:blank_rune",
+      "irons_spellbooks:legendary_ink",
+      "irons_spellbooks:scroll",
+      "traveloptics:cradle_of_will#50%",
+      "traveloptics:music_disc_nightwarden#20%",
+      "traveloptics:stellothorn",
+      "traveloptics:withered_excrucis"
+    ],
+    "id": "traveloptics:the_nightwarden",
+    "scale": 10,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 194
+  },
+  {
+    "drops": [
+      "monsterexpansion:monster_hardbone#75%",
+      "monsterexpansion:rhyza_carapace#50%",
+      "monsterexpansion:rhyza_claw#86%",
+      "monsterexpansion:rhyza_fur",
+      "monsterexpansion:rhyza_gleam_core#50%",
+      "monsterexpansion:rhyza_scale#68%",
+      "monsterexpansion:serrated_sharpclaw#25%"
+    ],
+    "id": "monsterexpansion:rhyza",
+    "scale": 11,
+    "y_offset": 0,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 195
+  },
+  {
+    "drops": [
+      "monsterexpansion:monster_hardbone#75%",
+      "monsterexpansion:skrythe_armorplate",
+      "monsterexpansion:skrythe_fang#50%",
+      "monsterexpansion:skrythe_frill#66%",
+      "monsterexpansion:skrythe_wing_membrane#66%",
+      "monsterexpansion:vocal_resonance_fold#25%"
+    ],
+    "id": "monsterexpansion:skrythe",
+    "scale": 5,
+    "y_offset": -6,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 196
+  },
+  {
+    "drops": [
+      "minecraft:blue_ice#68%",
+      "monsterexpansion:deepfreeze_gland#25%",
+      "monsterexpansion:hoarfrost_shard#88%",
+      "monsterexpansion:leivekilth_armorplate",
+      "monsterexpansion:leivekilth_rimepelt#91%",
+      "monsterexpansion:leivekilth_tusk#50%",
+      "monsterexpansion:monster_hardbone#75%"
+    ],
+    "id": "monsterexpansion:leivekilth",
+    "scale": 3,
+    "y_offset": -14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 197
+  },
+  {
+    "drops": [],
+    "id": "wraithon:wraithon",
+    "scale": 4,
+    "y_offset": -14,
+    "broken_model": false,
+    "additional_info": false,
+    "position": 198
+  }
+]
