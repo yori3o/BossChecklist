@@ -4,6 +4,7 @@
 
 In-game checklist of every boss in your modpack: check drops, find where to meet them, and mark them as beaten, all in one place.
 
+[![rating](https://yori3o.com/badges/boss-checklist.svg)](https://yori3o.com/en/mods/boss-checklist#reviews)
 [![Modrinth downloads](https://img.shields.io/modrinth/dt/boss-checklist?logo=modrinth&label=Modrinth)](https://modrinth.com/mod/boss-checklist)
 [![CurseForge downloads](https://img.shields.io/curseforge/dt/1355708?logo=curseforge&label=CurseForge)](https://www.curseforge.com/minecraft/mc-mods/boss-checklist)
 [![License](https://img.shields.io/github/license/yori3o/BossChecklist)](LICENSE)
