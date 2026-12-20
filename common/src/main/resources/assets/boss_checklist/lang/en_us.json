@@ -634,5 +634,20 @@
 
   "boss_checklist.summon.eternal_starlight_the_gatekeeper": "Find him at the ruins of the Starlight portal in the Overworld.",
   "boss_checklist.summon.eternal_starlight_starlight_golem": "Use §1Seeking Eye§r§0 in Starlight while holding Redstone Dust in your other hand.",
-  "boss_checklist.summon.eternal_starlight_lunar_monstrosity": "Use §1Seeking Eye§r§0 in Starlight while holding Vines in your other hand."
+  "boss_checklist.summon.eternal_starlight_lunar_monstrosity": "Use §1Seeking Eye§r§0 in Starlight while holding Vines in your other hand.",
+  "boss_checklist.mod.meetyourfight": "Meet Your Fight",
+  "boss_checklist.boss.meetyourfight_swampjaw": "Swampjaw",
+  "boss_checklist.summon.meetyourfight_swampjaw": "Use Fossil Bait.",
+  "boss_checklist.boss.meetyourfight_bellringer": "Bellringer",
+  "boss_checklist.summon.meetyourfight_bellringer": "Ring the Haunted Bell.",
+  "boss_checklist.boss.meetyourfight_dame_fortuna": "Dame Fortuna",
+  "boss_checklist.summon.meetyourfight_dame_fortuna": "Use Devil's Ante.",
+  "boss_checklist.boss.meetyourfight_rosalyne": "Rosalyne, Blade of Dusk",
+  "boss_checklist.summon.meetyourfight_rosalyne": "Use the Dusk Key.",
+  "boss_checklist.mod.plenty_of_golems": "Plenty of Golems",
+  "boss_checklist.boss.plenty_of_golems_ancient_of_prismarine": "Ancient of Prismarine",
+  "boss_checklist.summon.plenty_of_golems_ancient_of_prismarine": "Find the Ancient of Prismarine statue in the ruins and interact with it.",
+  "boss_checklist.mod.scguns": "Scorched Guns 2",
+  "boss_checklist.boss.scguns_scamp_tank": "Scamppanzer",
+  "boss_checklist.summon.scguns_scamp_tank": "Look for the Scamppanzer from Scorched Guns 2. Named raid captains are separate encounters."
 }

@@ -50,7 +50,7 @@ public class ClientDataSaver {
         if (!file.exists()) return;
 
         try (FileReader reader = new FileReader(file)) {
-            Type type = new TypeToken<List<String>>() {}.getType();
+            Type type = TypeToken.getParameterized(List.class, String.class).getType();
             List<String> list = GSON.fromJson(reader, type);
 
             if (list != null) {

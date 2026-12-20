@@ -526,5 +526,23 @@
     },
     {
         "id": "eternal_starlight:starlight_golem"
-    }
+    },
+	{
+		"id": "meetyourfight:swampjaw"
+	},
+	{
+		"id": "meetyourfight:bellringer"
+	},
+	{
+		"id": "meetyourfight:dame_fortuna"
+	},
+	{
+		"id": "meetyourfight:rosalyne"
+	},
+	{
+		"id": "plenty_of_golems:ancient_of_prismarine"
+	},
+	{
+		"id": "scguns:scamp_tank"
+	}
 ]

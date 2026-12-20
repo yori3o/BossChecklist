@@ -9,7 +9,7 @@ import com.yori3o.boss_checklist.impl.PlatformUtil;
 
 import net.minecraft.client.resources.language.ClientLanguage;
 
-import com.google.common.reflect.TypeToken;
+import com.google.gson.reflect.TypeToken;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.stream.JsonReader;
@@ -118,7 +118,7 @@ public class OverlapManager {
 
         if (PlatformUtil.isClient()) {
             try (Reader reader = Files.newBufferedReader(OVERLAP_BOSSES_PATH)) {
-                Type listType = new TypeToken<List<BossDefinition>>() {}.getType();
+                Type listType = TypeToken.getParameterized(List.class, BossDefinition.class).getType();
                 List<BossDefinition> list = GSON.fromJson(new JsonReader(reader), listType);
 
                 for (BossDefinition def : list) {
@@ -130,7 +130,7 @@ public class OverlapManager {
 
 
             try (Reader reader = Files.newBufferedReader(OVERLAP_EN_US_PATH)) {
-                Type listType = new TypeToken<Map<String, String>>() {}.getType();
+                Type listType = TypeToken.getParameterized(Map.class, String.class, String.class).getType();
                 Map<String, String> list = GSON.fromJson(new JsonReader(reader), listType);
                 OVERLAP_EN_US.putAll(list);
             } catch (Exception e) {
@@ -143,7 +143,7 @@ public class OverlapManager {
         OVERLAP_SERVER_BOSSES_IDS.clear();
         if (!OVERLAP_SERVER_BOSSES_IDS_PATH.toFile().exists()) return;
         try (Reader reader = Files.newBufferedReader(OVERLAP_SERVER_BOSSES_IDS_PATH)) {
-            Type listType = new TypeToken<List<String>>() {}.getType();
+            Type listType = TypeToken.getParameterized(List.class, String.class).getType();
             List<String> list = GSON.fromJson(new JsonReader(reader), listType);
             OVERLAP_SERVER_BOSSES_IDS.addAll(list);
         } catch (Exception e) {
@@ -155,7 +155,7 @@ public class OverlapManager {
         OVERLAP_POSITIONS.clear();
         if (!OVERLAP_POSITIONS_PATH.toFile().exists()) return;
         try (Reader reader = Files.newBufferedReader(OVERLAP_POSITIONS_PATH)) {
-            Type mapType = new TypeToken<Map<String, Float>>() {}.getType();
+            Type mapType = TypeToken.getParameterized(Map.class, String.class, Float.class).getType();
             Map<String, Float> map = GSON.fromJson(new JsonReader(reader), mapType);
             OVERLAP_POSITIONS.putAll(map);
         } catch (Exception e) {

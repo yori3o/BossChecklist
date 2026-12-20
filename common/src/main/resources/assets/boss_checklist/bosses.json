@@ -2631,5 +2631,82 @@
         "broken_model": false,
         "additional_info": false,
         "position": 176
+    },
+    {
+        "drops": [
+            "meetyourfight:mossy_tooth",
+            "minecraft:bone",
+            "minecraft:vine",
+            "minecraft:dirt"
+        ],
+        "id": "meetyourfight:swampjaw",
+        "scale": 16,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 177
+    },
+    {
+        "drops": [
+            "meetyourfight:phantoplasm",
+            "minecraft:gold_ingot"
+        ],
+        "id": "meetyourfight:bellringer",
+        "scale": 18,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 178
+    },
+    {
+        "drops": [
+            "meetyourfight:fortunes_favor",
+            "minecraft:emerald",
+            "minecraft:book"
+        ],
+        "id": "meetyourfight:dame_fortuna",
+        "scale": 20,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 179
+    },
+    {
+        "drops": [
+            "meetyourfight:violet_bloom",
+            "minecraft:book"
+        ],
+        "id": "meetyourfight:rosalyne",
+        "scale": 18,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 180
+    },
+    {
+        "drops": [
+            "plenty_of_golems:the_ancient_anchor"
+        ],
+        "id": "plenty_of_golems:ancient_of_prismarine",
+        "scale": 7,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 181
+    },
+    {
+        "drops": [
+            "minecraft:gunpowder",
+            "scguns:advanced_round",
+            "scguns:ancient_brass",
+            "scguns:blueprint_scrap",
+            "scguns:exo_suit_blueprint"
+        ],
+        "id": "scguns:scamp_tank",
+        "scale": 12,
+        "y_offset": 6,
+        "broken_model": false,
+        "additional_info": false,
+        "position": 182
     }
 ]

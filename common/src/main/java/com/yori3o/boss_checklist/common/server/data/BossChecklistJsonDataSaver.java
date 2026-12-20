@@ -41,34 +41,34 @@ public class BossChecklistJsonDataSaver {
 
     public static void saveGlobalStatistics(File worldDir, Map<String, Float> playerDamages) throws IOException {
         File file = new File(getFolder(worldDir), FILE_GLOBAL_STATISTICS);
-        saveMap(file, playerDamages, new TypeToken<Map<String, Float>>() {}.getType());
+        saveMap(file, playerDamages, TypeToken.getParameterized(Map.class, String.class, Float.class).getType());
     }
 
     public static Map<String, Float> loadGlobalStatistics(File worldDir) throws IOException {
         File file = new File(getFolder(worldDir), FILE_GLOBAL_STATISTICS);
-        return loadMap(file, new TypeToken<Map<String, Float>>() {}.getType());
+        return loadMap(file, TypeToken.getParameterized(Map.class, String.class, Float.class).getType());
     }
 
 
     public static void saveLatestBossBattles(File worldDir, Map<String, ServerBossAttempt> serverBossAttempts) throws IOException {
         File file = new File(getFolder(worldDir), FILE_LATEST_BOSS_BATTLES);
-        saveMap(file, serverBossAttempts, new TypeToken<Map<String, ServerBossAttempt>>() {}.getType());
+        saveMap(file, serverBossAttempts, TypeToken.getParameterized(Map.class, String.class, ServerBossAttempt.class).getType());
     }
 
     public static Map<String, ServerBossAttempt> loadLatestBossBattles(File worldDir) throws IOException {
         File file = new File(getFolder(worldDir), FILE_LATEST_BOSS_BATTLES);
-        return loadMap(file, new TypeToken<Map<String, ServerBossAttempt>>() {}.getType());
+        return loadMap(file, TypeToken.getParameterized(Map.class, String.class, ServerBossAttempt.class).getType());
     }
 
 
     public static void saveDefeatedBosses(File worldDir, Map<String, String> bossKillers) throws IOException {
         File file = new File(getFolder(worldDir), FILE_DEFEATED_BOSSES);
-        saveMap(file, bossKillers, new TypeToken<Map<String, String>>() {}.getType());
+        saveMap(file, bossKillers, TypeToken.getParameterized(Map.class, String.class, String.class).getType());
     }
 
     public static Map<String, String> loadDefeatedBosses(File worldDir) throws IOException {
         File file = new File(getFolder(worldDir), FILE_DEFEATED_BOSSES);
-        return loadMap(file, new TypeToken<Map<String, String>>() {}.getType());
+        return loadMap(file, TypeToken.getParameterized(Map.class, String.class, String.class).getType());
     }
 
 
