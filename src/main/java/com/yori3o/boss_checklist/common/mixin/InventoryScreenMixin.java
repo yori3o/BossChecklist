@@ -17,10 +17,11 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 
-/**
- * This mixin adds an open button to the pause menu.
- */
+//? if >=26.4 {
+/*@Mixin(net.minecraft.client.gui.screens.inventory.AbstractRecipeBookScreen.class)
+*///? } else {
 @Mixin(InventoryScreen.class)
+//? }
 public abstract class InventoryScreenMixin extends Screen {
 
 
@@ -33,6 +34,8 @@ public abstract class InventoryScreenMixin extends Screen {
         at = @At(value = "TAIL")
     )
     private void BossChecklist$addBossChecklistButton(CallbackInfo ci) {
+        // 26.4 moved init to the recipe book base class, shared with crafting and furnaces.
+        if (!((Object) this instanceof InventoryScreen)) return;
         if (DynamicConfigHandler.client().inventoryOpenButtonEnabled) {
             int x;
             int y;
