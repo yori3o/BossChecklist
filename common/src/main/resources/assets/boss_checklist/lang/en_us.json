@@ -649,5 +649,19 @@
   "boss_checklist.summon.plenty_of_golems_ancient_of_prismarine": "Find the Ancient of Prismarine statue in the ruins and interact with it.",
   "boss_checklist.mod.scguns": "Scorched Guns 2",
   "boss_checklist.boss.scguns_scamp_tank": "Scamppanzer",
-  "boss_checklist.summon.scguns_scamp_tank": "Look for the Scamppanzer from Scorched Guns 2. Named raid captains are separate encounters."
+  "boss_checklist.summon.scguns_scamp_tank": "Look for the Scamppanzer from Scorched Guns 2. Named raid captains are separate encounters.",
+  "boss_checklist.telemetry.title": "Yori3o • Optional analytics",
+  "boss_checklist.telemetry.info": "Help yori3o understand how the mods are used. This profile can send yori3o.com a random installation ID, session ID, start time, Minecraft and loader versions, yori3o mods and versions, game language, session length and time in worlds. No player names or server addresses. Session details expire after 30 days, activity days after 61. Totals are retained. You can turn this off here.",
+  "boss_checklist.telemetry.confirm_info": "Stop analytics and delete session data and activity for this installation from yori3o.com? Overall anonymous totals stay. A temporary ID hash blocks delayed requests for 8 days. If offline, deletion will retry on the next launch.",
+  "boss_checklist.telemetry.on": "Analytics on",
+  "boss_checklist.telemetry.off": "Analytics off",
+  "boss_checklist.telemetry.enable": "Enable analytics",
+  "boss_checklist.telemetry.disable": "Turn off analytics",
+  "boss_checklist.telemetry.delete": "Delete my data…",
+  "boss_checklist.telemetry.confirm": "Turn off and delete",
+  "boss_checklist.telemetry.cancel": "Cancel",
+  "boss_checklist.telemetry.done": "Done",
+  "boss_checklist.telemetry.deleted": "Data deleted • Analytics off",
+  "boss_checklist.telemetry.waiting": "Waiting for deletion • Analytics off",
+  "boss_checklist.telemetry.error": "Check permissions for the config folder"
 }
