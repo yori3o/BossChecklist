@@ -1,4 +1,4 @@
-"""Strict, offline validation of the shipped catalog and (optionally) all eight jars."""
+"""Strict, offline validation of the shipped catalog and (optionally) all ten jars."""
 from __future__ import annotations
 
 import argparse
@@ -12,7 +12,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "src/main/resources"
 ASSETS = RES / "assets/boss_checklist"
-TARGETS = {f"{v}-{loader}" for v in ("1.21.1", "26.1", "26.2", "26.3") for loader in ("fabric", "neoforge")}
+TARGETS = {f"{v}-{loader}" for v in ("1.21.1", "26.1", "26.2", "26.3", "26.4") for loader in ("fabric", "neoforge")}
 ID = re.compile(r"[a-z0-9_.-]+:[a-z0-9/._-]+\Z")
 FIELDS = {"id", "drops", "scale", "y_offset", "broken_model", "rotate_y", "additional_info", "position", "wiki_link", "health", "armor", "type", "mod_version", "mod_versions", "legacy_scale", "legacy_y_offset"}
 
@@ -96,13 +96,13 @@ def validate():
 
 def artifacts(folder):
     jars = sorted(path for path in folder.glob("*.jar") if not path.name.endswith("-sources.jar"))
-    if len(jars) != 8:
-        raise ValueError(f"Expected eight mod jars in {folder}, got {len(jars)}")
+    if len(jars) != len(TARGETS):
+        raise ValueError(f"Expected ten mod jars in {folder}, got {len(jars)}")
     targets = set()
     for jar in jars:
         loader = "neoforge" if "-neoforge-" in jar.name else "fabric"
         game = jar.name.split("+", 1)[1].removesuffix(".jar")
-        target = f"{'26.1' if game == '26.1.2' else game}-{loader}"
+        target = f"{'26.1' if game == '26.1.2' else '26.4' if game == '26.4.1' else game}-{loader}"
         targets.add(target)
         major = 65 if game == "1.21.1" else 69
         forbidden = b"net/fabricmc/" if loader == "neoforge" else b"net/neoforged/"

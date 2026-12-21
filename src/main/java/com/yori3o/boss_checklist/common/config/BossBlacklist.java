@@ -23,7 +23,7 @@ public final class BossBlacklist {
         Set<String> loaded = new LinkedHashSet<>();
         if (Files.exists(path)) {
             try (var reader = Files.newBufferedReader(path)) {
-                List<String> entries = GSON.fromJson(reader, new TypeToken<List<String>>() {}.getType());
+                List<String> entries = GSON.fromJson(reader, TypeToken.getParameterized(List.class, String.class).getType());
                 if (entries != null) for (String id : entries) {
                     if (id == null || !id.matches("[a-z0-9_.-]+:[a-z0-9/._-]+")) {
                         throw new IOException("Invalid boss blacklist id: " + id);

@@ -766,5 +766,20 @@
 
   "boss_checklist.summon.loot_n_explore_frost_monarch": "Заберите корону у Запечатанного монарха в замке. Shift + ПКМ с короной укажет путь к храму. В храме отпустите Shift и поставьте корону из основной руки на блок замёрзших душ. Сложность не ниже лёгкой.",
 
-  "boss_checklist.summon.archaion_last_of_deepslate": "Найдите Древнюю крепость по карте из сундука Древнего города. Соберите четыре эхо-заряда в глубинных хранилищах и примените их к спящему стражу."
+  "boss_checklist.summon.archaion_last_of_deepslate": "Найдите Древнюю крепость по карте из сундука Древнего города. Соберите четыре эхо-заряда в глубинных хранилищах и примените их к спящему стражу.",
+  "boss_checklist.mod.meetyourfight": "Meet Your Fight",
+  "boss_checklist.boss.meetyourfight_swampjaw": "Болотная пасть",
+  "boss_checklist.summon.meetyourfight_swampjaw": "Используйте ископаемую приманку.",
+  "boss_checklist.boss.meetyourfight_bellringer": "Звонарь",
+  "boss_checklist.summon.meetyourfight_bellringer": "Позвоните в призрачный колокол.",
+  "boss_checklist.boss.meetyourfight_dame_fortuna": "Госпожа Фортуна",
+  "boss_checklist.summon.meetyourfight_dame_fortuna": "Используйте дьявольскую ставку.",
+  "boss_checklist.boss.meetyourfight_rosalyne": "Розалин, Клинок сумерек",
+  "boss_checklist.summon.meetyourfight_rosalyne": "Используйте сумеречный ключ.",
+  "boss_checklist.mod.plenty_of_golems": "Plenty of Golems",
+  "boss_checklist.boss.plenty_of_golems_ancient_of_prismarine": "Призмариновый древний",
+  "boss_checklist.summon.plenty_of_golems_ancient_of_prismarine": "Найдите в руинах статую призмаринового древнего и взаимодействуйте с ней.",
+  "boss_checklist.mod.scguns": "Scorched Guns 2",
+  "boss_checklist.boss.scguns_scamp_tank": "Скамппанцер",
+  "boss_checklist.summon.scguns_scamp_tank": "Найдите танк Scamppanzer из Scorched Guns 2. Именные командиры рейдов не засчитываются."
 }

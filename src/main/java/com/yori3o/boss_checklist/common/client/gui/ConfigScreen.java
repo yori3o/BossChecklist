@@ -186,7 +186,14 @@ public class ConfigScreen extends Screen {
 
     @Override
 //? if >=26.1 {
+//? if >=26.4 {
+    /*public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
+        int mouseX = guiGraphics.mouseX();
+        int mouseY = guiGraphics.mouseY();
+        float partialTick = guiGraphics.partialTicks();
+    *///? } else {
     public void extractRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
+    //? }
 //? } elif <26.1 {
 //    public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick) {
 //        super.render(guiGraphics, mouseX, mouseY, partialTick);
@@ -211,7 +218,14 @@ public class ConfigScreen extends Screen {
 
     @Override
 //? if >=26.1 {
+//? if >=26.4 {
+    /*public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+        int mouseX = guiGraphics.mouseX();
+        int mouseY = guiGraphics.mouseY();
+        float partialTick = guiGraphics.partialTicks();
+    *///? } else {
     public void extractBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
+    //? }
         super.extractBackground(guiGraphics, mouseX, mouseY, partialTick);
 //? } elif <26.1 {
 //    public void renderBackground(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick) {

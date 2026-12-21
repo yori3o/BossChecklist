@@ -49,7 +49,7 @@ public class BossRegistry {
 
         for (var res : mc.getResourceManager().getResourceStack(BOSSES_JSON)) {
             try (Reader reader = res.openAsReader()) {
-                Type listType = new TypeToken<List<BossDefinition>>() {}.getType();
+                Type listType = TypeToken.getParameterized(List.class, BossDefinition.class).getType();
                 List<BossDefinition> definitions = GSON.fromJson(reader, listType);
                 if (definitions != null) loaded.addAll(definitions);
 

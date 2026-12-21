@@ -1,8 +1,6 @@
 package com.yori3o.boss_checklist.common.command;
 
 
-import com.yori3o.boss_checklist.common.client.boss.BossDefinition;
-import com.yori3o.boss_checklist.common.client.data.BossRegistry;
 import com.yori3o.boss_checklist.common.network.ServerSender;
 import com.yori3o.boss_checklist.common.server.ServerStorage;
 import com.yori3o.boss_checklist.common.server.data.ServerBossIdsLoader;
@@ -43,7 +41,9 @@ public final class SetDefeatedCommand {
     private static void registerCommands(CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(
             Commands.literal("boss_checklist")
-//? if >=26.1 {
+//? if >=26.4 {
+/*                .requires(Commands.hasPermission(new net.minecraft.server.permissions.PermissionCheck.Require(Permissions.COMMANDS_ADMIN)))
+*///? } elif >=26.1 {
                 .requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
 //? } elif <26.1 {
 //                .requires(src -> src.hasPermission(2))
@@ -54,7 +54,12 @@ public final class SetDefeatedCommand {
 //? } elif <26.1 {
 //                    .then(Commands.argument("boss_id", ResourceLocationArgument.id())
 //?}
-                        .suggests(SetDefeatedCommand::suggestBossIds)
+                        //? if >=26.4 {
+                        /*.suggests(net.minecraft.commands.suggestions.SuggestionProviders.serverOnly(
+                            (server, context, builder) -> suggestBossIds(builder)))
+                        *///? } else {
+                        .suggests((context, builder) -> suggestBossIds(builder))
+                        //? }
                         .then(Commands.argument("defeated", BoolArgumentType.bool())
                             .executes(SetDefeatedCommand::executeSetDefeated)
                         )
@@ -63,9 +68,9 @@ public final class SetDefeatedCommand {
         );
     }
 
-    private static CompletableFuture<Suggestions> suggestBossIds(CommandContext<CommandSourceStack> ctx, SuggestionsBuilder builder) {
-        for (BossDefinition boss : BossRegistry.all() ) {
-            builder.suggest(boss.id());
+    private static CompletableFuture<Suggestions> suggestBossIds(SuggestionsBuilder builder) {
+        for (String id : ServerBossIdsLoader.LOADED_BOSSES) {
+            if (ServerBossIdsLoader.isBoss(id)) builder.suggest(id);
         }
         return builder.buildFuture();
     }

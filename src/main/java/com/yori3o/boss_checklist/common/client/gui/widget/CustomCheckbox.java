@@ -94,7 +94,14 @@ public class CustomCheckbox extends AbstractWidget {
 
     @Override
 //? if >=26.1 {
+//? if >=26.4 {
+    /*public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics) {
+        int mouseX = guiGraphics.mouseX();
+        int mouseY = guiGraphics.mouseY();
+        float partialTick = guiGraphics.partialTicks();
+    *///? } else {
     public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
+    //? }
 //? } elif <26.1 {
 //    public void renderWidget(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick) {
 //?}
