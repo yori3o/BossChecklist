@@ -24,7 +24,13 @@ configurations {
     }
 }
 
+repositories {
+    maven { url = "https://api.modrinth.com/maven"; content { includeGroup "maven.modrinth" } }
+}
+
 dependencies {
+    modCompileOnly "maven.modrinth:modmenu:7.2.2"
+
     modImplementation "net.fabricmc:fabric-loader:$rootProject.fabric_loader_version"
 
     // Fabric API. This is technically optional, but you probably want it anyway.

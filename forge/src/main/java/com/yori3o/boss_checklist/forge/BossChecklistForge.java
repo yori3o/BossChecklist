@@ -21,6 +21,10 @@ public class BossChecklistForge {
 
     public BossChecklistForge() {
         (new BossChecklist()).init();
+        if (net.minecraftforge.fml.loading.FMLEnvironment.dist.isClient()
+                && net.minecraftforge.fml.ModList.get().isLoaded("yet_another_config_lib_v3")) {
+            ClientSettings.register();
+        }
 
         //EventHandler.whenRegisterPayloads();
 

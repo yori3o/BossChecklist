@@ -15,6 +15,7 @@
   "license": "MIT Licence",
   "icon": "logo.png",
   "entrypoints": {
+    "modmenu": ["com.yori3o.boss_checklist.telemetry.ModMenuIntegration"],
     "main": [
       "com.yori3o.boss_checklist.fabric.BossChecklistFabric"
     ],
@@ -40,4 +41,3 @@
     }
   }
 }
-
