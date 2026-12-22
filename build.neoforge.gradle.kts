@@ -40,6 +40,8 @@ repositories {
 }
 
 dependencies {
+    compileOnly("maven.modrinth:yacl:${property("deps.yacl")}")
+
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     testImplementation("com.google.code.gson:gson:2.11.0")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.11.4")

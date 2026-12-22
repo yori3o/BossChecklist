@@ -29,7 +29,11 @@
 //public class BossChecklistNeoForgeClient {
 //
 //
-//    public BossChecklistNeoForgeClient(IEventBus modBus) {
+//    public BossChecklistNeoForgeClient(IEventBus modBus, net.neoforged.fml.ModContainer container) {
+//        if (net.neoforged.fml.ModList.get().isLoaded("yet_another_config_lib_v3")) {
+//            container.registerExtensionPoint(net.neoforged.neoforge.client.gui.IConfigScreenFactory.class,
+//                (mod, parent) -> com.yori3o.boss_checklist.telemetry.TelemetryOptions.create(parent));
+//        }
 //        modBus.addListener(BossChecklistNeoForgeClient::onRegisterKeyMappings);
 //        modBus.addListener(BossChecklistNeoForgeClient::onAddClientReloadListeners);
 //
@@ -85,7 +89,11 @@
 //public class BossChecklistNeoForgeClient {
 //
 //
-//    public BossChecklistNeoForgeClient(IEventBus modBus) {
+//    public BossChecklistNeoForgeClient(IEventBus modBus, net.neoforged.fml.ModContainer container) {
+//        if (net.neoforged.fml.ModList.get().isLoaded("yet_another_config_lib_v3")) {
+//            container.registerExtensionPoint(net.neoforged.neoforge.client.gui.IConfigScreenFactory.class,
+//                (mod, parent) -> com.yori3o.boss_checklist.telemetry.TelemetryOptions.create(parent));
+//        }
 //        modBus.addListener(BossChecklistNeoForgeClient::onRegisterKeyMappings);
 //        modBus.addListener(BossChecklistNeoForgeClient::onAddClientReloadListeners);
 //
