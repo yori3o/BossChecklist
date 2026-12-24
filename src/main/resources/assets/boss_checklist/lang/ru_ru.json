@@ -781,17 +781,5 @@
   "boss_checklist.summon.plenty_of_golems_ancient_of_prismarine": "Найдите в руинах статую призмаринового древнего и взаимодействуйте с ней.",
   "boss_checklist.mod.scguns": "Scorched Guns 2",
   "boss_checklist.boss.scguns_scamp_tank": "Скамппанцер",
-  "boss_checklist.summon.scguns_scamp_tank": "Найдите танк Scamppanzer из Scorched Guns 2. Именные командиры рейдов не засчитываются.",
-  "boss_checklist.telemetry.title": "Аналитика yori3o",
-  "boss_checklist.telemetry.client": "Клиент",
-  "boss_checklist.telemetry.toggle": "Отправлять статистику",
-  "boss_checklist.telemetry.delete": "Удалить мои данные",
-  "boss_checklist.telemetry.action": "Удалить…",
-  "boss_checklist.telemetry.waiting": "Ожидает удаления",
-  "boss_checklist.telemetry.info": "Включено по умолчанию для всех модов yori3o в этом профиле. На yori3o.com отправляются случайные ID установки и сессии, время запуска, версии игры, загрузчика и модов yori3o, язык игры, длительность сессии и время в мире. Сессии хранятся 30 дней, дни активности — 61 день. Отключение очищает очередь после сохранения.",
-  "boss_checklist.telemetry.mod": "Boss Checklist",
-  "boss_checklist.telemetry.confirm_info": "Отключить аналитику и удалить с yori3o.com сессии и дни активности этой установки? Общие итоги сохранятся. Хеш ID останется на 8 дней для блокировки запоздавших запросов. Без сети удаление повторится при следующем запуске.",
-  "boss_checklist.telemetry.confirm": "Отключить и удалить",
-  "boss_checklist.telemetry.cancel": "Отмена",
-  "boss_checklist.telemetry.error": "Проверь доступ к папке config"
+  "boss_checklist.summon.scguns_scamp_tank": "Найдите танк Scamppanzer из Scorched Guns 2. Именные командиры рейдов не засчитываются."
 }

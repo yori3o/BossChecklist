@@ -30,7 +30,7 @@
 //
 //
 //    public BossChecklistNeoForgeClient(IEventBus modBus, net.neoforged.fml.ModContainer container) {
-//        if (net.neoforged.fml.ModList.get().isLoaded("yet_another_config_lib_v3")) {
+//        if (net.neoforged.fml.ModList.get().isLoaded("yo_telemetry")) {
 //            container.registerExtensionPoint(net.neoforged.neoforge.client.gui.IConfigScreenFactory.class,
 //                (mod, parent) -> com.yori3o.boss_checklist.telemetry.TelemetryOptions.create(parent));
 //        }
@@ -90,7 +90,7 @@
 //
 //
 //    public BossChecklistNeoForgeClient(IEventBus modBus, net.neoforged.fml.ModContainer container) {
-//        if (net.neoforged.fml.ModList.get().isLoaded("yet_another_config_lib_v3")) {
+//        if (net.neoforged.fml.ModList.get().isLoaded("yo_telemetry")) {
 //            container.registerExtensionPoint(net.neoforged.neoforge.client.gui.IConfigScreenFactory.class,
 //                (mod, parent) -> com.yori3o.boss_checklist.telemetry.TelemetryOptions.create(parent));
 //        }

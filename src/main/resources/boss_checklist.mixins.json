@@ -4,7 +4,6 @@
   "package": "com.yori3o.boss_checklist.common.mixin",
   "compatibilityLevel": "${java}",
   "client": [
-    "TelemetryLifecycleMixin",
     "PauseScreenMixin",
     "MouseMixin",
     "ClientLanguageMixin",
