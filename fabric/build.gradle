@@ -59,3 +59,18 @@ shadowJar {
 remapJar {
     inputFile.set shadowJar.archiveFile
 }
+
+// Shadow treats JAR inputs as dependencies. Embed the release after remapping.
+remapJar {
+    def bundle = rootProject.file("libs/yo_telemetry/1.20.1-fabric")
+    inputs.dir(bundle)
+    doLast {
+        java.nio.file.FileSystems.newFileSystem(archiveFile.get().asFile.toPath(), [:]).withCloseable { zip ->
+            bundle.eachFileRecurse(groovy.io.FileType.FILES) { file ->
+                def target = zip.getPath("/" + bundle.toPath().relativize(file.toPath()).toString().replace(File.separator, "/"))
+                java.nio.file.Files.createDirectories(target.parent)
+                java.nio.file.Files.copy(file.toPath(), target, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+            }
+        }
+    }
+}
