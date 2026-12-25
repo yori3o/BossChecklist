@@ -40,6 +40,8 @@ dependencies {
     shadowBundle project(path: ':common', configuration: 'transformProductionForge')
 }
 
+version = '5.2.2'
+
 processResources {
     inputs.property 'version', project.version
 
